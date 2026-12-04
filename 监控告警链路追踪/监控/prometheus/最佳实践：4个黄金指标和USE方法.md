@@ -105,6 +105,3 @@ USE方法全称"Utilization Saturation and Errors Method"，主要用于分析�
 
 ![](https://yunlzheng.gitbook.io/prometheus-book/~gitbook/image?url=https%3A%2F%2F2416223964-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-legacy-files%2Fo%2Fassets%252F-LBdoxo9EmQ0bJP2BuUi%252F-LPS8LQB5PdyyY0X1z6h%252F-LPS8NI0J-F_01SeCTRB%252FUSEMethod.png%3Fgeneration%3D1540234774540779%26alt%3Dmedia&width=768&dpr=3&quality=100&sign=fed1d4b21a8313d4e4f3ae0f4a366979&sv=3)
 
-识别资源瓶颈
-
-Last updated

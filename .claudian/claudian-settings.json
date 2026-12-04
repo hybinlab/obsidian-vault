@@ -1,6 +1,6 @@
 {
   "userName": "阿B",
-  "permissionMode": "yolo",
+  "permissionMode": "normal",
   "model": "openai-codex/gpt-6-luna",
   "effortLevel": "medium",
   "serviceTier": "default",
@@ -250,7 +250,7 @@
   },
   "savedProviderPermissionMode": {
     "claude": "yolo",
-    "codex": "yolo",
+    "codex": "normal",
     "opencode": "normal"
   },
   "enableAutoScroll": true,
