@@ -2,7 +2,7 @@
 type: SOP
 tags:
   - linux
-  - 排障
+  - 网络排障
 publish: true
 ---
 # curl 网络请求诊断

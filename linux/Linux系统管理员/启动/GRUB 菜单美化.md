@@ -2,7 +2,6 @@
 type: 学习笔记
 tags:
   - linux
-  - 系统管理
   - 启动流程
 ---
 # GRUB 菜单美化

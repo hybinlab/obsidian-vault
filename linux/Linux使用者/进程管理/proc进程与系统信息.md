@@ -1,8 +1,8 @@
 ---
 tags:
-  - Linux
+  - linux
   - 进程管理
-  - proc
+type: 学习笔记
 ---
 # `/proc`：进程与系统信息
 
@@ -46,3 +46,9 @@ ls -l /proc/1234/fd
 不要随意修改 `/proc/sys/` 中的参数；写入可能立即改变内核行为。
 
 **记忆**：`/proc/<PID>/` 看进程，`/proc` 下其他条目常用于查看系统或内核信息。**条目内容和访问权限可能受内核版本、配置及用户权限影响。
+
+
+## 参考资料
+
+- [proc(5) 手册](https://man7.org/linux/man-pages/man5/proc.5.html)
+- [Linux Kernel Documentation：The /proc Filesystem](https://docs.kernel.org/filesystems/proc.html)

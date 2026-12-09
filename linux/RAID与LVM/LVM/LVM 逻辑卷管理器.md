@@ -2,7 +2,9 @@
 tags:
   - linux
   - LVM
+  - 存储
 publish: true
+type: 学习笔记
 ---
 ## 一、为什么需要 LVM
 
@@ -150,3 +152,8 @@ PVE 默认用的就是 LVM-Thin：给 VM 分配 32G 磁盘，实际只占用已�
 - 扩容安全（先扩 LV 再扩文件系统），缩容危险（先缩文件系统再缩 LV，且 xfs 不支持缩容）
 - 云服务器（如阿里云 ECS）底层已有多副本 + LVM 管理，一般不需要手动折腾
 - fstab 写 UUID 而不是设备路径
+
+## 参考资料
+
+- [LVM2 官方文档](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/9/html/configuring_and_managing_logical_volumes/index)
+- [lvm(8) 手册](https://man7.org/linux/man-pages/man8/lvm.8.html)

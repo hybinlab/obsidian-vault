@@ -1,8 +1,9 @@
 ---
 tags:
-  - Linux
+  - linux
   - 计划任务
   - cron
+type: 学习笔记
 ---
 # `cron` 与 `anacron` 周期性计划任务
 
@@ -78,3 +79,9 @@ systemctl status crond  # RHEL 系常见
 第一条表示 1 天周期，启动 anacron 后至少延迟 5 分钟再运行（若任务到期）；第二条是 7 天周期、延迟 10 分钟。任务标识用于记录时间戳，应保持唯一。实际何时运行还取决于系统如何调用/调度 `anacron`，发行版配置可能不同。
 
 简记：`cron` 按时间点调度，适合持续运行的机器和精确定时；`anacron` 按日周期补跑，适合可能关机错过时间的机器。
+
+
+## 参考资料
+
+- [crontab(5) 手册](https://man7.org/linux/man-pages/man5/crontab.5.html)
+- [ArchWiki：Cron](https://wiki.archlinux.org/title/Cron)

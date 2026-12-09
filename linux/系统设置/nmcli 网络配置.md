@@ -4,7 +4,6 @@ tags:
   - linux
   - 网络配置
 ---
-
 # nmcli 网络配置
 
 使用 `nmcli` 查看和配置由 NetworkManager 管理的网络连接。Arch Linux 与 Ubuntu 的命令基本一致；前提是系统已安装并启用 NetworkManager，且目标网卡由它管理。

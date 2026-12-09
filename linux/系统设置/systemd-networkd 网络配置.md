@@ -3,8 +3,8 @@ type: SOP
 tags:
   - linux
   - 网络配置
+  - systemd
 ---
-
 # systemd-networkd 网络配置
 
 `systemd-networkd` 是 systemd 提供的网络管理服务，适合服务器和无桌面环境。使用前先确认服务状态及目标网卡：

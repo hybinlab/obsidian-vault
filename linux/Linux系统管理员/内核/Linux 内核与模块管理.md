@@ -2,7 +2,6 @@
 type: 学习笔记
 tags:
   - linux
-  - 系统管理
   - 内核
 ---
 # Linux 内核与模块管理
@@ -84,6 +83,10 @@ options 模块名 参数名=值
 - `/etc/modprobe.d/*.conf`：保存 modprobe 选项等配置。
 
 内核与模块在启动流程中的位置，见 [[linux/Linux系统管理员/启动/Linux 启动流程概述]]。
+
+## 相关笔记
+
+- [[Linux系统管理员/启动/GRUB 配置文件解读]]
 
 ## 参考资料
 

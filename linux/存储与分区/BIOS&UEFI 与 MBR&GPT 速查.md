@@ -1,8 +1,8 @@
 ---
 type: 学习笔记
 tags:
-  - 存储
   - linux
+  - 存储
 publish: true
 ---
 ## 两个不同层面
@@ -90,3 +90,9 @@ fdisk -l /dev/sda
 - UEFI 启动需要一个 FAT32 格式的 EFI 分区（通常 512M）
 - BIOS + GPT 启动需要一个 1M 的 BIOS boot 分区（无文件系统，给 GRUB 用）
 - PVE 创建 VM 默认是 BIOS 模式；如需 UEFI，创建 VM 时要手动选择 OVMF (UEFI) 固件并添加 EFI Disk
+
+
+## 参考资料
+
+- [UEFI Specification](https://uefi.org/specifications)
+- [UEFI FAQ：GPT 与 MBR](https://uefi.org/faq)

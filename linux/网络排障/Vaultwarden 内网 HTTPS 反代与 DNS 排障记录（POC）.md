@@ -1,8 +1,10 @@
 ---
 tags:
   - linux
+  - Vaultwarden
   - 排障
 publish: true
+type: 排障记录
 ---
 > 日期：2026-08-24 场景：自托管 Vaultwarden 需要 HTTPS，homelab 内网访问 状态：✅ 已解决，可复用
 

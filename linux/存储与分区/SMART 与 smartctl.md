@@ -4,7 +4,6 @@ tags:
   - linux
   - 存储
 ---
-
 # SMART 与 smartctl
 
 SMART（Self-Monitoring, Analysis and Reporting Technology）是硬盘和 SSD 提供的自我监测与诊断机制。Linux 上常用 `smartctl` 读取 SMART 信息；它由 `smartmontools` 软件包提供。

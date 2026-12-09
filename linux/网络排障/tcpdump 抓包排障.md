@@ -1,8 +1,9 @@
 ---
 tags:
   - linux
-  - 排障
+  - 网络排障
 publish: true
+type: SOP
 ---
 ## 为什么 tcpdump 要单独一篇
 
@@ -159,3 +160,13 @@ tcpdump -ni eth0 icmp
 
 - [[网络故障排查]] — 完整排障决策树，tcpdump 是第⑧步的最后手段
 - [[linux/防火墙/防火墙总览.md]] — 防火墙规则配置，配合 tcpdump 验证规则是否生效
+
+
+## 相关笔记
+
+- [[网络排障/curl 网络请求诊断]]
+
+## 参考资料
+
+- [tcpdump(8) 手册](https://www.tcpdump.org/manpages/tcpdump.1.html)
+- [RFC 9293：Transmission Control Protocol](https://www.rfc-editor.org/rfc/rfc9293)

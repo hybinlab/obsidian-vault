@@ -104,3 +104,7 @@ histogram_quantile(0.9, rate(prometheus_http_request_duration_seconds_bucket{han
 - 直接看原始 Counter 意义不大，它只是累计值；`rate()` / `increase()` 会处理重启归零。
 - Histogram 除 `_bucket` 外还暴露 `_sum`、`_count`；`_bucket` 本身是 Counter，所以生产里一般先 `rate()` 再 `histogram_quantile()`，且可以先 `sum by (le)` 跨实例聚合——这正是它比 Summary 好的地方。
 - 和 Loki 对照：LogQL 的 `rate()`、`count_over_time()` 本质是把日志行当 Counter 算，语法与 PromQL 相近，见 [[LogQL 指标查询]]；`unwrap` 取数值时，延迟类用 `quantile_over_time`，累计类用 `sum_over_time`。
+
+## 相关笔记
+
+- [[linux/性能指标与硬件参数/Linux 性能分析 60 秒]]

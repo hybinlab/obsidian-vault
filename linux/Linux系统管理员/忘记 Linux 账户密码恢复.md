@@ -2,7 +2,6 @@
 type: SOP
 tags:
   - linux
-  - 系统管理
   - 账户管理
 ---
 # 忘记 Linux 账户密码恢复

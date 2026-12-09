@@ -1,8 +1,9 @@
 ---
 tags:
-  - Linux
+  - linux
   - 计划任务
   - at
+type: 学习笔记
 ---
 # `at` 与 `batch`
 
@@ -60,3 +61,9 @@ atq
 ```
 
 计划任务的运行环境通常比交互式终端精简，命令建议使用绝对路径，并按需记录输出日志。
+
+
+## 参考资料
+
+- [at(1) 手册](https://man7.org/linux/man-pages/man1/at.1.html)
+- [at.allow(5) 手册](https://man7.org/linux/man-pages/man5/at.allow.5.html)

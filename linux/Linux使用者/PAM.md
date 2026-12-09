@@ -1,8 +1,9 @@
 ---
 tags:
-  - Linux
+  - linux
   - 用户管理
   - 安全
+type: 学习笔记
 ---
 # PAM（可插拔认证模块）
 
@@ -113,3 +114,9 @@ auth    required    pam_unix.so    try_first_pass
 ```
 
 表示对 `student` 组成员设置 `nproc` 硬限制为 20。以 `#` 开头的示例行是注释，不会生效。
+
+
+## 参考资料
+
+- [Linux-PAM System Administrator’s Guide](https://www.linux-pam.org/Linux-PAM-html/)
+- [pam.d(5) 手册](https://man7.org/linux/man-pages/man5/pam.d.5.html)

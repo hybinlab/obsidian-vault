@@ -3,6 +3,7 @@ tags:
   - linux
   - 防火墙
 publish: true
+type: 学习笔记
 ---
 RHEL/CentOS 系。对 [[linux/防火墙/nftables.md|nftables]]/[[linux/防火墙/iptables.md|iptables]] 的**动态管理层**，核心概念是 **zone（区域）**：把网卡分配到不同 zone，每个 zone 预设安全策略，改规则不用整体 reload 内核规则表。总览见 [[防火墙总览]]。
 
@@ -67,3 +68,12 @@ firewall-cmd --panic-off                           # 关闭应急状况模式
 |`--panic-on` / `--panic-off`|应急模式开关，出现攻击时一键断网|
 
 > ⚠️ `--permanent` 和不加是两套独立状态，改配置永远要加 `--permanent` 再 `--reload`，否则重启就丢。
+
+
+## 相关笔记
+
+- [[防火墙/ufw]]
+
+## 参考资料
+
+- [firewalld 官方文档](https://firewalld.org/documentation/)

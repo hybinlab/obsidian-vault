@@ -3,8 +3,8 @@ publish: true
 tags:
   - linux
   - 性能
+type: SOP
 ---
-
 整理自 Netflix 技术博客 *Linux Performance Analysis in 60,000 Milliseconds*。按自己的理解重写，示例都是自己机器（`docker-host`，10 个逻辑 CPU，Linux 6.8）上的输出。
 
 **目的**：登上一台有性能问题的 Linux 机器后，用 10 条命令、约 60 秒，对 CPU、内存、磁盘、网络的状况有个大致印象。看懂这些指标，才能看懂 Prometheus 里 `node_exporter` 的指标（对应关系集中在文末）。

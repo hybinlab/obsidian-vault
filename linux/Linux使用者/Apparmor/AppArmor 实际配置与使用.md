@@ -2,8 +2,8 @@
 type: SOP
 tags:
   - linux
-  - 安全
   - AppArmor
+  - 安全
 ---
 # AppArmor 实际配置与使用
 

@@ -3,6 +3,7 @@ tags:
   - linux
   - 命令
 publish: true
+type: 学习笔记
 ---
 ## 基本语法
 
@@ -184,3 +185,7 @@ grep -rl "old_string" /project/ | xargs sed -i 's/old_string/new_string/g'
 |`rg`（ripgrep）|最快，自动忽略.gitignore，推荐开发场景使用|
 
 日常运维用`grep`就够，代码库搜索推荐`rg`。
+
+## 参考资料
+
+- [grep(1) GNU 手册](https://www.gnu.org/software/grep/manual/grep.html)

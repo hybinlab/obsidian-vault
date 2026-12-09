@@ -4,7 +4,6 @@ tags:
   - linux
   - 系统设置
 ---
-
 # hostnamectl 修改主机名
 
 使用 `hostnamectl` 查看或修改 systemd 系统的主机名。Arch Linux 与 Ubuntu 的基本命令相同。

@@ -1,8 +1,9 @@
 ---
 tags:
-  - Linux
-  - 安全
+  - linux
   - SELinux
+  - 安全
+type: 学习笔记
 ---
 # SELinux 概述
 

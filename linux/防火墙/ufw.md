@@ -3,6 +3,7 @@ tags:
   - linux
   - 防火墙
 publish: true
+type: 学习笔记
 ---
 Debian/Ubuntu 系。对 [[linux/防火墙/iptables.md|iptables]]/[[linux/防火墙/nftables.md|nftables]] 的**简化命令行封装**，语法比 [[linux/防火墙/firewalld.md|firewalld]] 更直白，没有 zone 概念，就是一条条 allow/deny 规则 + 应用 profile。总览见 [[防火墙总览]]。
 
@@ -39,3 +40,9 @@ ufw allow 'Nginx Full'
 |`limit`|对高频连接自动限速封禁，SSH 端口强烈建议用它替代 allow|
 
 > ufw 规则最终也是写入 iptables/nftables，`ufw status` 之外想看底层实际规则可以 `iptables -nvL` 或 `nft list ruleset` 交叉验证。
+
+
+## 参考资料
+
+- [Ubuntu：UFW 防火墙](https://help.ubuntu.com/community/UFW)
+- [ufw(8) 手册](https://manpages.ubuntu.com/manpages/noble/en/man8/ufw.8.html)

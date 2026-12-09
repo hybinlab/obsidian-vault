@@ -2,7 +2,9 @@
 tags:
   - linux
   - 命令
+  - 进程管理
 publish: true
+type: 学习笔记
 ---
 ## 常用命令
 
@@ -112,3 +114,7 @@ ps -u $USER
 |输出方式|快照（一次性）|实时刷新|
 |适合场景|脚本处理、精确查找|实时监控、交互操作|
 |过滤|配合grep|内置过滤|
+
+## 参考资料
+
+- [ps(1) 手册](https://man7.org/linux/man-pages/man1/ps.1.html)

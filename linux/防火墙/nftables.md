@@ -3,6 +3,7 @@ tags:
   - linux
   - 防火墙
 publish: true
+type: 学习笔记
 ---
 	[[linux/防火墙/iptables.md|iptables]]/ip6tables/arptables/ebtables 的统一替代品，2026 年主流发行版的**实际执行者**（iptables 命令只是翻译层，走它的人本质还是在配置 nftables）。总览见 [[防火墙总览]]。
 
@@ -44,3 +45,17 @@ systemctl enable --now nftables
 ```
 
 > 判断当前内核后端：`iptables -V` 输出含 `(nf_tables)` 说明底层已经是 nftables 在跑，`(legacy)` 才是真正的旧 iptables。
+
+
+## 相关笔记
+
+- [[防火墙/firewalld]]
+
+## 相关笔记
+
+- [[防火墙/ufw]]
+
+## 参考资料
+
+- [nftables 官方 wiki](https://wiki.nftables.org/wiki-nftables/index.php/Main_Page)
+- [nft(8) 手册](https://manpages.debian.org/stable/nftables/nft.8.en.html)

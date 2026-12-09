@@ -161,3 +161,9 @@ umount /mnt/data
 ## 相关笔记
 
 - [[磁盘坏道排查与修复记录]] — SMART / badblocks / e2fsck 坏道实战排查案例
+
+
+## 参考资料
+
+- [fstab(5) 手册](https://man7.org/linux/man-pages/man5/fstab.5.html)
+- [findmnt(8) 手册](https://man7.org/linux/man-pages/man8/findmnt.8.html)

@@ -1,9 +1,9 @@
 ---
 tags:
-  - Linux
-  - 安全
+  - linux
   - AppArmor
-  - 基础概念
+  - 安全
+type: 学习笔记
 ---
 # AppArmor 概述
 
@@ -77,7 +77,7 @@ journalctl -k | grep -iE 'apparmor|DENIED|userns'
 sudo ausearch -m AVC -i
 ```
 
-## 参考
+## 参考资料
 
 - [Ubuntu Security: AppArmor](https://documentation.ubuntu.com/security/security-features/privilege-restriction/apparmor/)
 - [Ubuntu Server: Using AppArmor](https://ubuntu.com/server/docs/how-to/security/apparmor/)

@@ -2,7 +2,9 @@
 tags:
   - linux
   - RAID
+  - 存储
 publish: true
+type: 学习笔记
 ---
 RAID（Redundant Array of Independent Disks，独立冗余磁盘阵列）通过将多块硬盘组合使用，实现性能提升和/或数据冗余。核心思想是把数据切割后分散存放在多块盘上，利用分散读写提升性能，利用副本或校验信息保障安全。
 
@@ -161,3 +163,8 @@ umount /dev/md0
 mdadm -S /dev/md0
 # 4. 关机拔盘（如需要）
 ```
+
+## 参考资料
+
+- [md(4) Linux RAID 手册](https://man7.org/linux/man-pages/man4/md.4.html)
+- [mdadm(8) 手册](https://man7.org/linux/man-pages/man8/mdadm.8.html)

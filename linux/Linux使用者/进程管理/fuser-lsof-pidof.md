@@ -1,8 +1,8 @@
 ---
 tags:
-  - Linux
+  - linux
   - 进程管理
-  - 命令
+type: 学习笔记
 ---
 # `fuser`、`lsof` 与 `pidof`
 
@@ -36,3 +36,10 @@ sudo lsof -i :8080
 - 已知程序名，只想快速找 PID：用 `pidof`。
 
 权限不足时，某些进程或文件信息可能看不到，可按需使用 `sudo`。具体选项和输出会因工具版本而异，查阅本机 `man fuser`、`man lsof`、`man pidof`。
+
+
+## 参考资料
+
+- [fuser(1) 手册](https://man7.org/linux/man-pages/man1/fuser.1.html)
+- [lsof(8) 手册](https://man7.org/linux/man-pages/man8/lsof.8.html)
+- [pidof(8) 手册](https://man7.org/linux/man-pages/man8/pidof.8.html)

@@ -1,8 +1,8 @@
 ---
 tags:
-  - Linux
+  - linux
   - 进程管理
-  - ps
+type: 学习笔记
 ---
 # 用 `ps` 查看进程
 
@@ -63,3 +63,8 @@ pgrep -a ssh       # 按进程名查找并显示命令行
 | `CMD` | 命令 |
 
 需要精确理解本机列定义时，以 `man ps` 为准。
+
+
+## 参考资料
+
+- [ps(1) 手册](https://man7.org/linux/man-pages/man1/ps.1.html)

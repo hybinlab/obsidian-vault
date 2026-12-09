@@ -3,6 +3,7 @@ tags:
   - linux
   - 防火墙
 publish: true
+type: 学习笔记
 ---
 上层命令，规则最终由 [[linux/防火墙/nftables.md|nftables]] 内核框架执行（`iptables -V` 输出含 `(nf_tables)` 即为兼容层，`(legacy)` 才是真正走旧代码路径）。总览见 [[防火墙总览]]。
 
@@ -86,3 +87,17 @@ iptables-restore < /etc/sysconfig/iptables
 | `-N` / `-X`             | 新建/删除自定义链 | `-N LOGDROP`                                       |
 
 > `-m state --state ESTABLISHED,RELATED -j ACCEPT` 几乎是所有 INPUT 链的第一条规则，否则出站请求的回包会被拦。
+
+
+## 相关笔记
+
+- [[防火墙/firewalld]]
+
+## 相关笔记
+
+- [[防火墙/ufw]]
+
+## 参考资料
+
+- [iptables(8) 手册](https://man7.org/linux/man-pages/man8/iptables.8.html)
+- [Netfilter 项目文档](https://www.netfilter.org/documentation/)
