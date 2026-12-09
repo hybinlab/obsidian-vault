@@ -15,6 +15,7 @@ tags:
 
 关于 daemon 与 service 的区别，见 [[守护进程与服务]]。
 具体 `.service` 配置项示例见 [[systemd 服务单元配置示例]]。
+Linux 启动阶段的简要说明见 [[linux/Linux系统管理员/启动/Linux 启动流程概述]]。
 
 ## 需要先认识的概念
 

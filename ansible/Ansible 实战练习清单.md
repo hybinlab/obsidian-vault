@@ -16,7 +16,7 @@ publish: true
 
 - [x] 给你的 homelab 建一份 YAML 格式 Inventory，至少分两个组（比如 `docker_hosts`、`pi_hosts`），每台主机写清 `ansible_host`
 - [x] `ansible-inventory --graph` 检查分组结构对不对
-- [x] `ansible all -m ping` 测通所有节点；连不上就走一遍 [[linux/网络排障/网络故障排查 Runbook.md]]
+- [x] `ansible all -m ping` 测通所有节点；连不上就走一遍 [[网络故障排查]]
 - [x] 故意在 Inventory 里写错一个 IP，观察 `ping` 模块报错信息长什么样
 
 对应笔记：[[ansible/Ansible Inventory.md]]

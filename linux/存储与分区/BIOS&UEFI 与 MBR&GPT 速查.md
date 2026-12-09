@@ -1,4 +1,5 @@
 ---
+type: 学习笔记
 tags:
   - 存储
   - linux

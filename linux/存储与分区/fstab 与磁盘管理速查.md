@@ -1,4 +1,5 @@
 ---
+type: 学习笔记
 tags:
   - linux
   - 存储
@@ -159,4 +160,4 @@ umount /mnt/data
 
 ## 相关笔记
 
-- [[linux/磁盘排错/磁盘坏道排查与修复记录.md]] — SMART / badblocks / e2fsck 坏道实战排查案例
+- [[磁盘坏道排查与修复记录]] — SMART / badblocks / e2fsck 坏道实战排查案例

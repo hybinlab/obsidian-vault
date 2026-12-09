@@ -1,7 +1,8 @@
 ---
+type: SOP
 tags:
   - linux
-  - fdisk
+  - 存储
 publish: true
 ---
 
@@ -153,3 +154,7 @@ mount -a
 - fstab 写错可能导致开机卡住，改完一定用 `mount -a` 测试
 - 外接盘、可选盘在 fstab 中加 `nofail`，设备不在时不阻塞启动
 - 超过 2TB 的磁盘用 `gdisk` 或 `parted`，fdisk 对 GPT 的支持在老版本中不完善
+
+---
+
+Linux 启动流程中涉及的分区表与 EFI 系统分区，见 [[linux/Linux系统管理员/启动/Linux 启动流程概述]]。
