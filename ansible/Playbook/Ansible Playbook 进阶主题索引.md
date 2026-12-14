@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - Playbook
 ---
+
 ## Playbook 进阶主题一览
 
 来源：[Working with playbooks](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks.html) 官方索引页。这些是比 [[ansible/Playbook/Ansible Playbook 编写.md]] 更深入的主题，先列个索引存档，用到哪个再展开细节。
@@ -27,3 +31,15 @@ publish: true
 ## 优先级建议（homelab 场景）
 
 写实用 Playbook 最先会用到的：**Variables → Conditionals → Loops → Handlers**，这几个是家常便饭。其余（Templating/Filters/Lookups/Blocks/Delegation/Roles）随着 Playbook 复杂度提升，遇到具体需求时再单独深挖。
+
+## 相关笔记
+
+
+- [[ansible/Ansible 概念.md]] — Ansible 核心概念
+- [[ansible/Ansible 实战练习清单.md]] — 进阶主题练习
+- [[SRE/SRE 学习路径.md]] — 按需展开进阶主题的学习原则
+
+## 参考资料
+
+
+- [Working with playbooks](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks.html)

@@ -1,12 +1,11 @@
 ---
-publish: true
 tags:
   - Loki
   - LogQL
 cssclasses:
   - Loki
+type: 学习笔记
 ---
-
 ## 定位
 
 LogQL 是 Loki 的查询语言，语法基于 PromQL，但不需要先掌握 PromQL。特点是**查询时推断结构（schema on read）**，不用预先定义日志字段。
@@ -77,3 +76,12 @@ LogQL 是 Loki 的查询语言，语法基于 PromQL，但不需要先掌握 Pro
 - 日志查询：label filter 表达式、`drop` / `keep`、模板函数
 - 指标查询：range vector、日志范围聚合、`unwrap`、聚合运算符与 `by` / `without`
 - 各解析器的具体用法与性能差异
+
+
+## 相关笔记
+
+- [[监控告警链路追踪/日志/Loki 概述]]
+
+## 参考资料
+
+- [LogQL](https://grafana.com/docs/loki/latest/query/)

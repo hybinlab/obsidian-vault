@@ -1,9 +1,10 @@
-
 ---
 tags:
   - VPN
-  - 排障
+  - 网络排障
+type: 排障记录
 ---
+
 ## 环境
 
 * 路由器：OpenWrt + OpenClash（Meta 内核）
@@ -100,3 +101,7 @@ echo "address=/onecloud.xin/192.168.31.1" >> /etc/dnsmasq.conf
 ## 结论
 
 内网域名解析应由路由器本地 DNS（dnsmasq）处理，不应依赖公网 DNS 和代理工具。方案一改动最小、最可靠，且不影响 OpenClash 的其他配置。
+
+## 相关笔记
+
+- [[DNS泄露检测]] — 检查客户端是否经预期的 DNS 路径查询，而不仅是比对解析结果。

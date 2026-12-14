@@ -1,13 +1,11 @@
 ---
 publish: true
+cssclasses:
+type: 排障记录
 tags:
   - Alloy
-  - Loki
-  - homelab
-cssclasses:
-  - Alloy
+  - 排障
 ---
-
 把本机 systemd alloy 采集系统日志（syslog / auth.log / kern.log）、Hermes 日志（`~/.hermes/logs/`）和 Hindsight 日志（`/var/log/hindsight/`）推到 docker-host Loki 的实战记录，对应 [[监控告警链路追踪/Alloy/Alloy 采集 Prometheus 指标.md]] 那篇 Loki 配方的实际落地。
 
 ## 最终结果
@@ -261,3 +259,5 @@ Loki 标签 API 返回的 `cluster` 值包含 `homelab`，`job` 值包含 `docke
 - [[homelab/AI Agent/Hermes + Hindsight（Bare Metal）部署 SOP.md]] — Hindsight 服务本身的部署
 - [[Loki 日志告警与监控组件自监控]] — 基于这里采集的日志做告警（agent 断流会触发 LogIngestionStopped）
 - [[Ansible 批量部署 Alloy 实战记录]] — 同样的配置用 Ansible 推到 bastion / middleware
+- [[监控告警链路追踪/日志/Alloy 采集日志发送到 Loki]]
+- [[监控告警链路追踪/日志/Loki 概述]]

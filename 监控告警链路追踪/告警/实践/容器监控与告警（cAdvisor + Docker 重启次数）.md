@@ -2,7 +2,6 @@
 publish: true
 tags:
   - cAdvisor
-  - Docker
   - Prometheus
   - 告警
   - homelab

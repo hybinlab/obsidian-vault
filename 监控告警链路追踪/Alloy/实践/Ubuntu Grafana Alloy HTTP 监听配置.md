@@ -1,9 +1,9 @@
 ---
 publish: true
+type: SOP
 tags:
   - Alloy
-  - HTTP
-  - 监听配置
+  - 配置
 ---
 ## 问题
 

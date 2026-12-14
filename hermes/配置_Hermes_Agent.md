@@ -1,3 +1,9 @@
+---
+type: 学习笔记
+tags:
+  - Hermes
+---
+
 本页的 Python 依赖命令使用 [PM 准备的源码环境](https://hermes-agent.nousresearch.com/docs/zh-Hans/reference/package-management#developer-workflow) 。 依赖变更后，请重新激活该 checkout 并重启 Hermes。
 
 所有设置均存储在 `~/.hermes/` 目录中，便于访问。
@@ -18,6 +24,8 @@
 ```
 
 ## 管理配置
+
+首次设置见 [[安装指南 (Installation)#安装后配置|安装后配置]]；版本升级后缺少配置项时，见 [[更新与卸载 (Updating & Uninstalling)#推荐更新后验证|更新后验证]]。
 
 ```bash
 hermes config              # 查看当前配置
@@ -51,6 +59,8 @@ hermes config set OPENROUTER_API_KEY sk-or-...  # 保存到 .env
    > 机密（API 密钥、bot token、密码）放入 `.env` 。其他所有内容（模型、终端后端、压缩设置、内存限制、工具集）放入 `config.yaml` 。当两者都设置时， `config.yaml` 对非机密设置优先。
 
 ## 环境变量替换
+
+配置与凭据分开存放的例子：[[Webhooks（事件触发与消息投递）#启用与静态路由|Webhook 路由与签名密钥]]。
 
 可以在 `config.yaml` 中使用 `${VAR_NAME}` 语法引用环境变量：
 
@@ -495,6 +505,8 @@ skills:
 开启后，任何被标记的 `skill_manage` 写入都会以审批提示的形式出现，并附带扫描器的理由。接受的写入落地；拒绝的写入向 agent 返回解释性错误。
 
 ## 内存配置
+
+下面是内置记忆的容量设置；接入外部记忆服务的实例见 [[Hermes + Hindsight（Bare Metal）部署 SOP#7. Hermes 配置 Hindsight Provider|配置 Hindsight Provider]]。
 
 ```yaml
 memory:
@@ -1225,6 +1237,8 @@ tts:
 
 ## 显示设置
 
+终端宠物用的是 `display.pet`，配置示例见 [[Pets（宠物与氛围互动）#配置位置与排查|宠物显示与排查]]。
+
 ```yaml
 display:
   tool_progress: all # off | new | all | verbose
@@ -1554,6 +1568,8 @@ web:
 
 ## 浏览器
 
+选择本地引擎并验证网页读取，见 [[Lightpanda 安装与使用#接入 Hermes|Lightpanda 接入步骤]]。
+
 配置浏览器自动化行为：
 
 ```yaml
@@ -1753,8 +1769,6 @@ Hermes 使用两种不同的上下文范围：
 - 如果 `SOUL.md` 不存在，Hermes 会自动生成默认的 `SOUL.md` 。
 - 所有加载的上下文文件上限为 20,000 字符，并进行智能截断。
 
-另请参阅：
-
 ## 工作目录
 
 | 上下文                                 | 默认值                                 |
@@ -1770,3 +1784,7 @@ Hermes 使用两种不同的上下文范围：
 MESSAGING_CWD=/home/myuser/projects    # Gateway 会话
 TERMINAL_CWD=/workspace                # 所有终端会话
 ```
+
+## 参考资料
+
+- [Hermes 官方文档：配置目录、优先级与配置项](https://hermesagent.com/docs/zh-Hans/user-guide/configuration)

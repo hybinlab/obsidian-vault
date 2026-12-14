@@ -1,7 +1,9 @@
 ---
 publish: true
+type: 学习笔记
+tags:
+  - Alloy
 ---
-
  [[监控告警链路追踪/Alloy/Alloy 组件配置规则.md]] 提到"组件控制器负责依赖图增量更新、循环引用检测"，这篇展开控制器具体管什么、组件的健康状态怎么定义、配置怎么热重载。
 
 ## 控制器的四项职责
@@ -60,3 +62,12 @@ publish: true
 
 - [[监控告警链路追踪/Alloy/Alloy 组件配置规则.md]] — 依赖图、循环引用检测、求值顺序细节
 - [[监控告警链路追踪/Alloy/Alloy 构建 Pipeline.md]] — 用 UI 看组件健康状态排查 pipeline 问题
+- [[监控告警链路追踪/Alloy/Alloy HTTP 接口参考]]
+- [[监控告警链路追踪/Alloy/Alloy 自定义组件]]
+- [[监控告警链路追踪/Alloy/Grafana Alloy 概述]]
+- [[监控告警链路追踪/Alloy/实践/Alloy 接入 Prometheus 实战记录]]
+- [[监控告警链路追踪/日志/Alloy 采集日志发送到 Loki]]
+## 参考资料
+
+- [Grafana Alloy 文档](https://grafana.com/docs/alloy/latest/)
+- [Grafana Alloy 组件参考](https://grafana.com/docs/alloy/latest/reference/components/)

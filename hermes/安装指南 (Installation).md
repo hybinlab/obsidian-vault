@@ -1,6 +1,9 @@
 ---
-publish: true
+type: SOP
+tags:
+  - Hermes
 ---
+
 两分钟内通过一行命令完成 Hermes Agent 的安装。
 
 ## 快速安装
@@ -89,7 +92,7 @@ source ~/.bashrc   # 或: source ~/.zshrc
 hermes             # 启动对话！
 ```
 
-后续可通过以下命令重新配置各项设置：
+能收到模型回复，才算验证了从 CLI 到模型的整条链路。后续可通过以下命令重新配置；配置文件的位置和优先级见 [[配置_Hermes_Agent|Hermes 配置]]。
 
 ``` bash
 hermes model          # 选择 LLM provider 和模型
@@ -109,7 +112,7 @@ hermes setup          # 运行完整设置向导一次性配置所有内容
 
 ## Nix 用户
 
-Nix/NixOS 用户请参考 [Nix & NixOS Setup](/docs/zh-Hans/getting-started/nix-setup) 页面，使用 Nix flake、声明式 NixOS 模块和可选容器模式。
+Nix/NixOS 用户请参考 [Nix 与 NixOS 安装](https://hermesagent.com/docs/zh-Hans/getting-started/nix-setup) 页面，使用 Nix flake、声明式 NixOS 模块和可选容器模式。
 
 ## 手动 / 开发者安装
 
@@ -129,8 +132,12 @@ sudo npx playwright install-deps chromium
 
 然后以非特权服务用户身份运行常规安装程序即可。
 
-## 相关信息
+## 相关笔记
 
-* [快速开始 (Quickstart)](/docs/zh-Hans/getting-started/quickstart)
-* [更新与卸载](/docs/zh-Hans/getting-started/updating)
-* [Nix & NixOS Setup](/docs/zh-Hans/getting-started/nix-setup)
+- [[Android Termux安装Hermes|在 Android 上用 Termux 安装]]：手机端的依赖与桌面不同。
+- [[更新与卸载 (Updating & Uninstalling)|更新、回滚与卸载]]：按原安装方式选择维护步骤。
+- [[Pets（宠物与氛围互动）|Hermes Pets]]：在可用的 CLI 中启用终端宠物。
+
+## 参考资料
+
+- Hermes 官方文档：[快速开始](https://hermesagent.com/docs/zh-Hans/getting-started/quickstart)。

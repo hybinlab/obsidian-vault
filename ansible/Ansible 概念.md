@@ -1,5 +1,8 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - 配置管理
 ---
 
 ## 核心术语
@@ -76,3 +79,15 @@ Vault 用于加密要提交到 Git 的敏感数据，实际是否需要看场景
 ## 实战练习
 
 看完笔记不代表会用，练手清单见 [[ansible/Ansible 实战练习清单.md]]
+
+## 相关笔记
+
+
+- [[ansible/Ansible 安装指南（Ubuntu）.md]] — Ubuntu 上通过 pipx 安装 ansible-core
+- [[SRE/SRE 学习路径.md]] — Ansible 在 SRE 工具链中的定位
+- [[监控告警链路追踪/Alloy/安装/Alloy 安装 - Ansible.md]] — Ansible 在 Alloy 批量部署中的实际应用
+
+## 参考资料
+
+
+- [Ansible concepts](https://docs.ansible.com/projects/ansible/latest/getting_started/basic_concepts.html)

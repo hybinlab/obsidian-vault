@@ -1,3 +1,9 @@
+---
+type: 学习笔记
+tags:
+  - Git
+---
+
 ## 目录
 
 * [简介](#%E7%AE%80%E4%BB%8B)
@@ -565,3 +571,7 @@ git remote prune origin
    * 测试验证
    * 合并到main分支
    * 创建发布标签
+
+## 参考资料
+
+- [Git 命令参考](https://git-scm.com/docs)

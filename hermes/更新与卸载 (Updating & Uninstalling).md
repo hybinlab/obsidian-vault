@@ -1,6 +1,9 @@
 ---
-publish: true
+type: SOP
+tags:
+  - Hermes
 ---
+
 ## 更新
 
 ### Git 安装
@@ -139,6 +142,8 @@ nix profile rollback
 
 ## 卸载
 
+删除程序和删除用户数据是两件事。下文的 `rm -rf ~/.hermes` 会一并删除该目录中的配置、凭据和会话；只想重装程序时不要执行这一行。
+
 ### Git 安装
 
 ``` bash
@@ -170,8 +175,11 @@ hermes gateway stop
 # macOS: launchctl remove ai.hermes.gateway
 ```
 
-## 相关信息
+## 相关笔记
 
-* [安装指南](/docs/zh-Hans/getting-started/installation)
-* [快速开始](/docs/zh-Hans/getting-started/quickstart)
-* [Nix & NixOS Setup](/docs/zh-Hans/getting-started/nix-setup)
+- [[安装指南 (Installation)|Hermes 安装指南]]：区分安装方式和数据目录。
+- [[配置_Hermes_Agent|Hermes 配置]]：更新后检查配置项，区分需要保留的配置和凭据。
+
+## 参考资料
+
+- Hermes 官方文档：[快速开始](https://hermesagent.com/docs/zh-Hans/getting-started/quickstart)、[Nix 与 NixOS 安装](https://hermesagent.com/docs/zh-Hans/getting-started/nix-setup)。

@@ -1,12 +1,10 @@
 ---
 publish: true
+cssclasses:
+type: 排障记录
 tags:
   - Alloy
-  - Ansible
-  - 部署
-  - homelab
-cssclasses:
-  - Alloy
+  - 排障
 ---
 > 日期：2026-10-07
 > 背景：bastion 只有 node_exporter（没有日志采集），middleware 什么都没装——Prometheus 一直抓它的 9100 端口，其实 node_exporter 从没装过。统一换成 Alloy：一个进程同时负责指标和日志，和 agent / database 的做法一致。

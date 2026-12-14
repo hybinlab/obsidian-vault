@@ -1,11 +1,10 @@
 ---
 publish: true
+cssclasses:
+type: 学习笔记
 tags:
   - Alloy
-cssclasses:
-  - Alloy
 ---
-
 前面笔记讲的 `local.file`、`prometheus.scrape`、`loki.write` 这些都是**组件**（有 label、能被引用导出值）。这篇讲的是另一类东西——**顶层配置块**：可选、不属于任何组件、每个配置文件最多出现一次、没有 Exports，专门用来配置 Alloy 进程本身的行为（日志怎么打、要不要开调试、配置从哪读）。
 
 ## 概览
@@ -113,3 +112,9 @@ foreach "redis" {
 
 - [[监控告警链路追踪/Alloy/Alloy 自定义组件.md]] — declare/argument/export
 - [[监控告警链路追踪/Alloy/Grafana Alloy 概述.md]] — 内置 UI/调试端口
+- [[监控告警链路追踪/Alloy/Alloy HTTP 接口参考]]
+
+## 参考资料
+
+- [Grafana Alloy 文档](https://grafana.com/docs/alloy/latest/)
+- [Grafana Alloy 组件参考](https://grafana.com/docs/alloy/latest/reference/components/)

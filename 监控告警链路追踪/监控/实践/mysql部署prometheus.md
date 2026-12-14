@@ -2,6 +2,7 @@
 publish: true
 tags:
   - 部署
+type: SOP
 ---
 > ⚠️ **旧版方案**：这篇讲的是独立部署 mysqld_exporter + Prometheus pull 采集的方式。database 这台机器已经决定改用 Alloy 内置的 `prometheus.exporter.mysql` 统一采集（跟 node 指标合并成一个 Alloy 进程，见 [[监控告警链路追踪/Alloy/实践/Alloy 接入 Prometheus 实战记录.md]]），本文档步骤仅作历史参考，迁移时记得卸载旧的 mysqld_exporter（见文末新增的"迁移到 Alloy 时的卸载步骤"）。
 

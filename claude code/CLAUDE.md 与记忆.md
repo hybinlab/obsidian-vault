@@ -1,5 +1,4 @@
 ---
-publish: true
 tags:
   - claude-code
   - 记忆

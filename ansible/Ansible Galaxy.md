@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - 命令
 ---
+
 ## ansible-galaxy 角色和集合管理
 
 `ansible-galaxy` 是管理 Ansible **角色（Roles）** 和 **集合（Collections）** 的命令行工具。用于搜索、安装、创建和发布可复用的 Ansible 组件，避免重复造轮子。
@@ -287,3 +291,16 @@ ansible-galaxy collection install -p ./collections -r requirements.yml --no-deps
 - **版本管理**：在 requirements.yml 中指定版本，避免破坏性更新
 - **离线部署**：使用 `collection download` 预下载，便于无网络环境部署
 - **依赖关系**：通过 `galaxy.yml` 或角色的 `meta/main.yml` 声明依赖
+
+## 相关笔记
+
+
+- [[ansible/Ansible 概念.md]] — Ansible 核心概念
+- [[ansible/Ansible 实战练习清单.md]] — Role 化练习
+- [[ansible/Playbook/Ansible Playbook 编写.md]] — Playbook 中使用 Role 和 Collection
+
+## 参考资料
+
+
+- [Using Ansible collections](https://docs.ansible.com/projects/ansible/latest/collections_guide/index.html)
+- [Roles](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_reuse_roles.html)

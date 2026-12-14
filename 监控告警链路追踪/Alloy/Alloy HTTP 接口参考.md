@@ -1,7 +1,9 @@
 ---
 publish: true
+type: 学习笔记
+tags:
+  - Alloy
 ---
-
 Alloy 内置的 HTTP 服务器（就是 UI 那个 `127.0.0.1:12345`，配置见 [[监控告警链路追踪/Alloy/Alloy 顶层配置块参考.md]] 里的 `http` 块）除了给人看的 UI，还暴露了一批供程序调用的接口。
 
 ## 端点列表
@@ -40,3 +42,9 @@ Alloy 内置的 HTTP 服务器（就是 UI 那个 `127.0.0.1:12345`，配置见 
 
 - [[监控告警链路追踪/Alloy/Alloy 组件控制器与生命周期.md]] — 健康状态、热重载机制
 - [[监控告警链路追踪/Alloy/Alloy 顶层配置块参考.md]] — `http` 块怎么配监听地址/TLS
+- [[监控告警链路追踪/Alloy/安装/Alloy 安装 - Linux]]
+
+## 参考资料
+
+- [Grafana Alloy 文档](https://grafana.com/docs/alloy/latest/)
+- [Grafana Alloy 组件参考](https://grafana.com/docs/alloy/latest/reference/components/)

@@ -1,11 +1,10 @@
 ---
 publish: true
+cssclasses:
+type: 学习笔记
 tags:
   - Alloy
-cssclasses:
-  - Alloy
 ---
-
 前面 [[监控告警链路追踪/Alloy/Alloy 构建 Pipeline.md]] 讲的是抽象的管道模式，这篇是官方给的 Prometheus 指标采集场景的具体落地配方，三个组件就能跑通：`discovery.*`（发现目标，可选）→ `prometheus.scrape`（抓）→ `prometheus.remote_write`（发）。
 
 ## 最小可用配置
@@ -141,3 +140,9 @@ target 对象里几个特殊字段：
 - [[监控告警链路追踪/Alloy/Alloy 构建 Pipeline.md]] — 多阶段/扇出等通用管道模式
 - [[监控告警链路追踪/Alloy/Alloy 函数调用.md]] — `sys.env()` 取环境变量
 - [[监控告警链路追踪/Alloy/Grafana Alloy 概述.md]] — 当前 homelab 规模判断为"知识存档，不急着部署"
+- [[监控告警链路追踪/Alloy/实践/Alloy 接入 Prometheus 实战记录]]
+- [[监控告警链路追踪/Alloy/实践/Alloy 采集 Loki 日志实战记录]]
+- [[监控告警链路追踪/日志/Alloy 采集日志发送到 Loki]]
+## 参考资料
+
+- [Grafana Alloy 文档](https://grafana.com/docs/alloy/latest/)

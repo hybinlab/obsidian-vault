@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - Playbook
 ---
+
 ## Loops（循环）
 
 `loop` 用来对一个列表里的每一项重复执行同一个 task，避免写多个重复 task。这是 [[ansible/Playbook/Ansible Playbook 进阶主题索引.md]] 中的第六个进阶主题。
@@ -236,6 +240,14 @@ loop: "{{ query('fileglob', '*.txt') }}"
 
 ## 相关笔记
 
+
 - [[ansible/Playbook/Ansible Playbook 进阶主题索引.md]] — 其他进阶主题一览
 - [[ansible/Playbook/Ansible Conditionals.md]] — when 和 loop 结合使用
 - [[ansible/Playbook/Ansible Templating.md]] — dict2items 等过滤器的 Jinja2 基础
+- [[ansible/Ansible 实战练习清单.md]] — 循环练习
+- [[ansible/Playbook/Ansible Register.md]] — 循环结果的 register 结构
+
+## 参考资料
+
+
+- [Loops](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_loops.html)

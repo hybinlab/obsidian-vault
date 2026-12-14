@@ -1,7 +1,7 @@
 ---
-publish: true
 tags:
-  - 命令笔记
+  - 开发环境
+type: 学习笔记
 ---
 
 ## fnm（Fast Node Manager）
@@ -98,3 +98,8 @@ nvm alias default 22   # 永久设为默认
 
 - [[homelab/初始化环境/nodejs安装]] — LXC 场景下 fnm 和 NodeSource 的实际选型记录
 - [[ansible/踩坑记录/Docker & fnm 部署踩坑记录]] — fnm 安装路径踩坑实录
+
+## 参考资料
+
+- [fnm：安装与使用](https://github.com/Schniz/fnm)
+- [nvm：版本切换与 .nvmrc](https://github.com/nvm-sh/nvm)

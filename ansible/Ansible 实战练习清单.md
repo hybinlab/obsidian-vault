@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - Playbook
 ---
+
 	## 说明
 
 按顺序做，每一关都是为了用上前面笔记里的某个知识点。做完打勾，卡住了回对应笔记翻。
@@ -142,3 +146,15 @@ enable + start docker 服务
 如果这九关做下来没有大问题，说明 Ansible 的日常使用和核心思维模型（Desired State + Idempotency）已经过关了。剩下的（Vault、Pull、模块开发）保持"知识存档，按需查阅"的状态就够，不需要专门刷。
 
 顺手看看 [[ansible/踩坑记录/Ansible pipx 安装踩坑记录.md]]，当时踩的坑里有没有能被这份 `docker-host.yml` 顺带自动化掉的手动步骤。
+
+## 相关笔记
+
+
+- [[ansible/Ansible 概念.md]] — 练习前的概念总览
+- [[SRE/SRE 学习路径.md]] — Ansible 在 SRE 学习路线中的定位
+
+## 参考资料
+
+
+- [Getting started with Ansible](https://docs.ansible.com/projects/ansible/latest/getting_started/index.html)
+- [Using Ansible playbooks](https://docs.ansible.com/projects/ansible/latest/playbook_guide/)

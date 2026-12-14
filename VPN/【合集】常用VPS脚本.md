@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - VPS
+  - Shell
 ---
+
 ## 1、DD重装脚本
 
 <https://www.nodeseek.com/post-116193-1>
@@ -404,3 +408,11 @@ echo "net.ipv6.conf.lo.disable_ipv6 = 1" >> /etc/sysctl.conf
 # 让配置立即生效
 sysctl -p
 ```
+
+## 相关笔记
+
+- [[服务器行业黑话大全]] — 查「杜甫」「母鸡」等脚本描述中的社区用语。
+
+## 参考资料
+
+- [LemonBench 项目说明](https://github.com/LemonBench/LemonBench)（对应综合测试部分，不代表合集中的其他脚本已经验证）

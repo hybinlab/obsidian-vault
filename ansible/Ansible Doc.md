@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - 命令
 ---
+
 ## ansible-doc 模块和插件文档查询
 
 `ansible-doc` 是一个**插件文档工具**，用于查看 Ansible 库中安装的模块、插件、角色等的详细文档。比手动查官网文档更快。
@@ -126,3 +130,16 @@ ansible-doc -s lineinfile >> my-playbook.yml
 - 若找不到某个模块，检查是否已通过 Collections 安装
 - 文档中的 `EXAMPLES` 部分最有参考价值，通常有实际使用案例
 - 结合 `less` 分页查看长文档：`ansible-doc service | less`
+
+## 相关笔记
+
+
+- [[ansible/Ansible 概念.md]] — Ansible 工具总览
+- [[ansible/Ansible 实战练习清单.md]] — 临时命令与模块查询练习
+- [[ansible/Ansible 模块.md]] — 模块与插件查询
+
+## 参考资料
+
+
+- [ansible-doc](https://docs.ansible.com/projects/ansible/latest/cli/ansible-doc.html)
+- [Using Ansible modules and plugins](https://docs.ansible.com/projects/ansible/latest/module_plugin_guide/index.html)

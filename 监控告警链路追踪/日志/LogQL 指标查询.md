@@ -1,12 +1,11 @@
 ---
-publish: true
 tags:
   - Loki
   - LogQL
 cssclasses:
   - Loki
+type: 学习笔记
 ---
-
 来源：https://grafana.com/docs/loki/latest/query/metric_queries/
 
 指标查询 = 对**日志查询的结果**套一个函数，把日志变成时间序列。这是 Grafana 面板（Time series、Stat、Bar gauge 等）的数据来源，日志查询（[[LogQL 日志查询]]）只能用在 Logs 面板里。
@@ -139,3 +138,13 @@ approx_topk(k, <vector expression>)
 - 无数据时用 `or vector(0)` 补零。
 - Stat / Bar gauge 的 Top N 用 `topk(N, sum by (x) (count_over_time(...[$__range])))`，并把查询类型设为 Instant。
 
+
+
+## 相关笔记
+
+- [[监控告警链路追踪/日志/LogQL 查询示例]]
+- [[监控告警链路追踪/日志/Loki 快速上手教程]]
+- [[监控告警链路追踪/日志/Loki 概述]]
+## 参考资料
+
+- [LogQL metric queries](https://grafana.com/docs/loki/latest/query/metric_queries/)

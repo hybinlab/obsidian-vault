@@ -1,7 +1,9 @@
 ---
 publish: true
+type: 学习笔记
+tags:
+  - Alloy
 ---
-
 前面所有笔记用到的都是 Alloy 自带的内置组件（`local.file`、`prometheus.scrape` 之类）。这篇讲怎么把一堆内置组件打包成一个**自己的组件**，在配置里当一个整体复用。
 
 ## 是什么
@@ -75,3 +77,9 @@ add "example" {
 - [[监控告警链路追踪/Alloy/Alloy 构建 Pipeline.md]] — 内部管道怎么搭
 - [[监控告警链路追踪/Alloy/Alloy 组件控制器与生命周期.md]] — 自定义组件同样遵循的生命周期
 - [[监控告警链路追踪/Alloy/Alloy 组件配置规则.md]] — 参数/导出的基础规则
+- [[监控告警链路追踪/Alloy/Grafana Alloy 概述]]
+
+## 参考资料
+
+- [Grafana Alloy 文档](https://grafana.com/docs/alloy/latest/)
+- [Grafana Alloy 组件参考](https://grafana.com/docs/alloy/latest/reference/components/)

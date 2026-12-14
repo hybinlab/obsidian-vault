@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - 命令
 ---
+
 ## ansible 临时命令常用参数
 
 语法：`ansible 受管主机节点 -m 模块名称 [-a 模块参数]`
@@ -112,3 +116,16 @@ ansible 192.168.10.22 -m ping
   ```bash
   ansible all -m command -a "ping -c 2 目标IP"
   ```
+
+## 相关笔记
+
+
+- [[ansible/Ansible 概念.md]] — Ansible 核心术语与工具关系
+- [[ansible/Ansible 实战练习清单.md]] — 临时命令与连通性练习
+- [[ansible/踩坑记录/Docker & fnm 部署踩坑记录.md]] — 实战中的检查模式问题
+
+## 参考资料
+
+
+- [Introduction to ad hoc commands](https://docs.ansible.com/projects/ansible/latest/command_guide/intro_adhoc.html)
+- [Working with command line tools](https://docs.ansible.com/projects/ansible/latest/command_line_tools.html)

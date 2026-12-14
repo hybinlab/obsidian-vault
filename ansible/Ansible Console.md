@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - 命令
 ---
+
 ## ansible-console 交互式命令行
 
 `ansible-console` 是一个 **REPL（交互式命令行界面）**，可以针对选定的清单持续执行临时任务，而不必每次都键入完整的 `ansible` 命令。
@@ -102,3 +106,14 @@ web2
 | Tab 补全 | ✗ | ✓ |
 | 适合一次性命令 | ✓ | ✗ |
 | 适合多个连续操作 | ✗ | ✓ |
+
+## 相关笔记
+
+
+- [[ansible/Ansible 概念.md]] — Ansible 核心术语与工具关系
+
+## 参考资料
+
+
+- [ansible-console](https://docs.ansible.com/projects/ansible/latest/cli/ansible-console.html)
+- [Working with command line tools](https://docs.ansible.com/projects/ansible/latest/command_line_tools.html)

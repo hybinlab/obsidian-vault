@@ -1,12 +1,11 @@
 ---
 publish: true
-tags:
-  - 日志
-  - 部署
 cssclasses:
+type: SOP
+tags:
   - Alloy
+  - 部署
 ---
-
 对应 [[监控告警链路追踪/Alloy/Grafana Alloy 概述.md]] 里"部署方式回顾"那节，homelab 现在实际用的就是这种方式。
 
 ## 安装命令

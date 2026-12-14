@@ -1,9 +1,8 @@
 ---
-publish: true
 tags:
-  - hermes
-  - Lightpanda
+  - Hermes
   - 浏览器自动化
+type: SOP
 ---
 
 > 整理：2026-11-05。基于本机安装结果、`lightpanda help` 及 Hermes 随安装提供的浏览器文档。
@@ -166,4 +165,7 @@ lightpanda help mcp
 lightpanda help run
 ```
 
-相关：[[配置_Hermes_Agent]]、[[Webhooks（事件触发与消息投递）]]。
+## 相关笔记
+
+- [[配置_Hermes_Agent#浏览器|Hermes 浏览器配置]]：核对引擎、云服务和 CDP 设置。
+- [[Webhooks（事件触发与消息投递）#静态路由与动态订阅|Webhook 路由热加载]]：区分路由变更与浏览器配置的生效方式。

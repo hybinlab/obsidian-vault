@@ -1,7 +1,10 @@
 ---
 publish: true
+type: 学习笔记
+tags:
+  - Alloy
+  - 可观测性
 ---
-
 ## 定位
 
 Grafana Alloy 是一个开源**遥测数据采集器**（collector），本质是内嵌了完整 OpenTelemetry Collector 的一个发行版。它不是存储或展示层，而是"采集层"，作用是把 metrics、logs、traces、profiles 这四类信号统一采集、处理，再转发给后端（Prometheus/Grafana Cloud、Loki、Tempo、Pyroscope 等）。
@@ -87,3 +90,11 @@ Docker/Podman 容器、Kubernetes(Helm)/OpenShift、Linux 包管理器(deb/rpm)�
 - [[监控告警链路追踪/Alloy/安装/Alloy 安装 - Linux.md]] — apt/dnf/zypper 包管理器 + systemd
 - [[监控告警链路追踪/Alloy/安装/Alloy 安装 - Ansible.md]] — 多机批量部署才划算
 - [[监控告警链路追踪/Alloy/安装/Alloy 安装 - macOS.md]] — 本地调试用
+- [[监控告警链路追踪/Alloy/实践/Alloy 接入 Prometheus 实战记录.md]] — 指标采集实战
+- [[监控告警链路追踪/Alloy/实践/Alloy 采集 Loki 日志实战记录.md]] — 日志采集实战
+- [[监控告警链路追踪/日志/Loki 概述.md]] — Alloy 作为 Loki 的日志采集端
+
+## 参考资料
+
+- [Grafana Alloy 文档](https://grafana.com/docs/alloy/latest/)
+- [Grafana Alloy：Components](https://grafana.com/docs/alloy/latest/reference/components/)

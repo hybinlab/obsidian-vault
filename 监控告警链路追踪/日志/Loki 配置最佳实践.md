@@ -1,12 +1,11 @@
 ---
-publish: true
 tags:
   - Loki
   - 最佳实践
 cssclasses:
   - Loki
+type: 学习笔记
 ---
-
 来源：https://grafana.com/docs/loki/latest/configure/bp-configure/
 
 相关：[[Loki 标签最佳实践]]、[[Loki 快速上手教程]]
@@ -176,3 +175,12 @@ docker inspect <loki容器名> --format '{{json .Mounts}}'    # 应看到 Destin
 ```
 
 `docker compose down -v` 会删除命名卷，日常操作不要带 `-v`。
+
+
+## 相关笔记
+
+- [[监控告警链路追踪/日志/Loki 概述]]
+
+## 参考资料
+
+- [Loki configuration](https://grafana.com/docs/loki/latest/configure/)

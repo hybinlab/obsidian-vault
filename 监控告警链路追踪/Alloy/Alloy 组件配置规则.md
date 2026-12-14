@@ -1,7 +1,9 @@
 ---
 publish: true
+type: 学习笔记
+tags:
+  - Alloy
 ---
-
 承接 [[监控告警链路追踪/Alloy/Alloy 配置语法入门.md]]，那篇讲的是语法长什么样，这篇讲组件配置的具体规则：参数分类、多实例、依赖关系、循环防护。
 
 ## 必填参数 vs 可选参数
@@ -135,3 +137,14 @@ prometheus.scrape "database" {
 
 - [[监控告警链路追踪/Alloy/Alloy 配置语法入门.md]] — Block/Attribute/Expression 语法基础
 - [[监控告警链路追踪/Alloy/Grafana Alloy 概述.md]] — Alloy 整体定位
+- [[监控告警链路追踪/Alloy/Alloy 函数调用]]
+- [[监控告警链路追踪/Alloy/Alloy 数据类型]]
+- [[监控告警链路追踪/Alloy/Alloy 构建 Pipeline]]
+- [[监控告警链路追踪/Alloy/Alloy 组件控制器与生命周期]]
+- [[监控告警链路追踪/Alloy/Alloy 自定义组件]]
+- [[监控告警链路追踪/Alloy/Alloy 运算符]]
+
+## 参考资料
+
+- [Grafana Alloy 文档](https://grafana.com/docs/alloy/latest/)
+- [Grafana Alloy 组件参考](https://grafana.com/docs/alloy/latest/reference/components/)

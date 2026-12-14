@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - 配置
 ---
+
 ## 配置文件位置
 
 默认：`/etc/ansible/ansible.cfg`
@@ -69,3 +73,13 @@ ansible-config validate
 # 查看所有可用配置项及说明（非常长，通常配合 grep 使用）
 ansible-config list | grep -i "key"
 ```
+
+## 相关笔记
+
+
+- [[ansible/Ansible 概念.md]] — Ansible 核心概念
+
+## 参考资料
+
+
+- [Ansible Configuration Settings](https://docs.ansible.com/projects/ansible/latest/reference_appendices/config.html)

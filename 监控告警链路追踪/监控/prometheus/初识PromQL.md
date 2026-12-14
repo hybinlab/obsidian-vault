@@ -1,10 +1,6 @@
 ---
 title: 初识PromQL
 source: https://yunlzheng.gitbook.io/prometheus-book/parti-prometheus-ji-chu/promql/prometheus-query-language
-author:
-published: 2020-03-31
-created: 2026-10-06
-description:
 tags:
   - PromQL
   - Prometheus

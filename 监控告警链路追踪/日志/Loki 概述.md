@@ -1,11 +1,10 @@
 ---
-publish: true
 tags:
   - Loki
 cssclasses:
   - Loki
+type: 学习笔记
 ---
-
 ## 定位
 
 Grafana Loki 是受 Prometheus 启发的**日志聚合系统**，特点是水平扩展、高可用、多租户。与 Prometheus 拉取指标不同，Loki 采用**推送**方式收集日志（由 [[Grafana Alloy 概述|Alloy]] 等采集器推送）。
@@ -51,7 +50,13 @@ Loki 的做法：**只索引元数据（标签），不索引日志内容**。�
 ### 采集端（Alloy）
 
 - [[Grafana Alloy 概述]]：Alloy 的定位
+- [[监控告警链路追踪/Alloy/Grafana Alloy 概述.md]] — Alloy 的整体定位与数据采集链路
 - [[Alloy Loki 组件总览]]：`loki.*` 组件
 - [[Alloy 采集日志发送到 Loki]]：采集并写入 Loki
 - [[Alloy 处理日志（多阶段 Pipeline）]]：日志处理流水线
 - [[Alloy 采集 Loki 日志实战记录]]：自建环境的实战记录
+
+
+## 参考资料
+
+- [Grafana Loki documentation](https://grafana.com/docs/loki/latest/)

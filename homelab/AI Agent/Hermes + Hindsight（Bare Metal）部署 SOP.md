@@ -158,6 +158,8 @@ set -a; source /opt/hindsight/hindsight.env; set +a
 
 ## 7. Hermes 配置 Hindsight Provider
 
+这里配置的是外部记忆服务；Hermes 内置记忆的容量限制见 [[配置_Hermes_Agent#内存配置|内置记忆配置]]。
+
 ```bash
 hermes memory setup      # 选择 Hindsight
 hermes memory status     # 期望: Provider: hindsight / Plugin: installed / Status: available

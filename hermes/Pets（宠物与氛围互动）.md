@@ -1,12 +1,10 @@
 ---
-publish: true
 tags:
-  - hermes
-  - Pets
-  - 趣味功能
+  - Hermes
+type: 学习笔记
 ---
 
-> 整理：2026-11-05。参考 [Hermes Pets 官方文档](https://hermes-agent.nousresearch.com/docs/user-guide/features/pets)，并核对本机随安装提供的说明。
+> 整理：2026-11-05。根据官方说明及本机随安装提供的文档整理。
 > 这是 Hermes 的界面宠物功能：把任务状态变成小动物的动作，还能对表达感谢、喜爱的消息作出回应。
 
 ## 有什么好玩的
@@ -129,4 +127,12 @@ Hermes 还支持 `/hatch <角色描述>`，别名 `/generate-pet`，先生成候
 
 生成自定义素材需要支持参考图的图像生成服务，会产生相应调用费用；单纯安装图库里的现成宠物不需要配置图像生成后端。想体验玩法时，先选现成宠物即可。
 
-相关：[[配置_Hermes_Agent]]、[[安装指南 (Installation)]]。
+## 相关笔记
+
+- [[安装指南 (Installation)|Hermes 安装指南]]：先确认 CLI 能正常启动。
+- [[配置_Hermes_Agent#显示设置|Hermes 显示设置]]：宠物选项所在的配置块。
+- [[Ghostty SSH 终端类型报错修复]]：远端不识别 `xterm-ghostty` 时，先排查终端类型，而不是改宠物素材。
+
+## 参考资料
+
+- [Hermes 官方文档：Pets](https://hermesagent.com/docs/user-guide/features/pets)

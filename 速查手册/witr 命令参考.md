@@ -1,3 +1,10 @@
+---
+type: 学习笔记
+tags:
+  - linux
+  - 进程管理
+---
+
 > **witr** — "Why is this running?" 进程溯源工具 回答：这个进程为什么在跑、怎么启动的、谁在管它。
 
 
@@ -207,3 +214,7 @@ witr completion fish > ~/.config/fish/completions/witr.fish
 sudo rm -f /usr/local/bin/witr
 sudo rm -f /usr/local/share/man/man1/witr.1
 ```
+
+## 参考资料
+
+- [witr 项目文档：查询方式、参数和输出](https://github.com/pranshuparmar/witr)

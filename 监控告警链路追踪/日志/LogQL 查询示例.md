@@ -1,12 +1,11 @@
 ---
-publish: true
 tags:
   - Loki
   - LogQL
 cssclasses:
   - Loki
+type: 学习笔记
 ---
-
 来源：https://grafana.com/docs/loki/latest/query/query_examples/
 
 相关：[[LogQL 日志查询]]、[[LogQL 指标查询]]、[[LogQL 模板函数]]、[[LogQL 查询最佳实践]]
@@ -190,3 +189,13 @@ avg(rate(({job="nginx"} |= "GET" | json | path="/home")[10s])) by (region)
 - 示例 13 把 `[10s]` 写在带括号的选择器和管道之后，写法不常见，我未验证，请实测；同时 10s 的区间对多数采集间隔过短。
 - 示例 9 的 `__error__ = ""` 正好印证了 [[LogQL 指标查询]] 中我标注为"待核实"的用法，现已有官方示例支持。
 - 示例 3、4 依赖 `/var/log/secure` 的具体字段位置，其他发行版需调整。
+
+
+## 相关笔记
+
+- [[监控告警链路追踪/日志/Loki 概述]]
+
+## 参考资料
+
+- [LogQL log queries](https://grafana.com/docs/loki/latest/query/log_queries/)
+- [LogQL metric queries](https://grafana.com/docs/loki/latest/query/metric_queries/)

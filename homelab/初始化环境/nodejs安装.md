@@ -73,4 +73,4 @@ fnm use 22
 fnm default 22      # 设为默认
 ```
 
-跨版本同理，把版本号换掉就行。旧版本不会自动删除，用 `fnm uninstall <version>` 手动清理。
+跨版本同理，把版本号换掉就行。旧版本不会自动删除，用 `fnm uninstall <version>` 手动清理。 更多版本切换命令见 [[速查手册/Node 版本管理器命令笔记|Node 版本管理器命令笔记]]。

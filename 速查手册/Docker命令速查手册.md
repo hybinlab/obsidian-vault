@@ -1,3 +1,9 @@
+---
+type: 学习笔记
+tags:
+  - Docker
+---
+
 ### Docker 命令速查手册
 
 > 目标：提供一份便于查阅的 Docker 命令手册，优先实用性与可复制性，覆盖镜像、容器、网络、数据卷、构建、Compose、日志排障、资源限制、安全与常见配方。
@@ -505,3 +511,7 @@ Compose：compose up | down | ps | logs | restart | exec | cp | run | build
 ——
 
 本文档为速查手册，建议结合团队约束与环境规范进行二次封装（模板、脚本与 Compose 片段库）。
+
+## 参考资料
+
+- [Docker CLI 命令参考](https://docs.docker.com/reference/cli/docker/)

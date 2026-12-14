@@ -1,3 +1,9 @@
+---
+type: 学习笔记
+tags:
+  - VPN
+---
+
 ## 一、传统 VPN 协议
 
 ### 1. OpenVPN
@@ -279,3 +285,13 @@ VLESS+Reality > Trojan > Hysteria2 > VMess+WS+TLS > SS > 其他
 | Shadowsocks | ⭐⭐⭐⭐ | ⭐⭐ | ⭐⭐⭐⭐⭐ | 逐渐淘汰 |
 | OpenVPN | ⭐⭐ | ⭐⭐ | ⭐⭐ | 不推荐 |
 | L2TP/IPSec | ⭐⭐ | ⭐ | ⭐⭐ | 淘汰 |
+
+## 相关笔记
+
+- [[Clash 云服务器安装指南]] — 已有代理节点时，在服务器上安装客户端使用。
+- [[VPN/部署/VLESS + Reality 自建节点部署文档|VLESS + Reality 自建节点部署]] — 从协议对比转到服务端部署。
+
+## 参考资料
+
+- [WireGuard：隧道协议与加密设计](https://www.wireguard.com/protocol/)
+- [Project X：VLESS 协议配置](https://xtls.github.io/config/outbounds/vless.html)

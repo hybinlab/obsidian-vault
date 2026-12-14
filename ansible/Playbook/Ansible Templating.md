@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - Playbook
 ---
+
 ## Templating（Jinja2）
 
 Ansible 用 **Jinja2** 模板引擎实现动态表达式，访问变量和 Facts。这是 [[ansible/Playbook/Ansible Playbook 进阶主题索引.md]] 中的第一个进阶主题。
@@ -206,6 +210,16 @@ server {
 
 ## 相关笔记
 
+
 - [[ansible/Playbook/Ansible Playbook 进阶主题索引.md]] — 其他进阶主题一览（Filters、Tests、Loops 等）
 - [[ansible/Playbook/Ansible Playbook 编写.md]] — Playbook 基础语法
 - [[ansible/Ansible 模块.md]] — template 模块的基本用法
+- [[ansible/Ansible 实战练习清单.md]] — 变量与模板练习
+- [[ansible/Playbook/Ansible Conditionals.md]] — when 条件表达式
+- [[ansible/Playbook/Ansible Loops.md]] — loop 与 Jinja2 过滤器
+
+## 参考资料
+
+
+- [Templating (Jinja2)](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_templating.html)
+- [Using variables](https://docs.ansible.com/projects/ansible/latest/user_guide/playbooks_variables.html)

@@ -1,12 +1,11 @@
 ---
-publish: true
 tags:
-  - hermes
+  - Hermes
   - webhook
-  - 消息网关
+type: 学习笔记
 ---
 
-> 整理日期：2026-11-03。参考 [Hermes 官方 Webhooks 文档](https://hermes-agent.nousresearch.com/docs/zh-Hans/user-guide/messaging/webhooks)，并补充本机源码 `db39ee3f28` 的行为与本次验收经验。版本更新后以实际安装版本为准。
+> 整理日期：2026-11-03。依据官方文档，并补充本机源码 `db39ee3f28` 的行为与本次验收经验。版本更新后以实际安装版本为准。
 > 本文记录功能与使用方式；Homelab 的账号、路由、诊断工具、验证与回退步骤见 [[Hermes 告警诊断 Webhook 接入 SOP]]。
 
 ## Webhook 解决什么问题
@@ -174,6 +173,10 @@ Webhook 的结果发到微信，只是跨渠道投递，不会重置微信原有
 
 ## 相关笔记
 
-- [[配置_Hermes_Agent]]
-- [[Hermes 告警诊断 Webhook 接入 SOP]]
-- [[Prometheus 告警 → ntfy 手机推送]]
+- [[配置_Hermes_Agent|Hermes 配置]]：区分静态路由设置与环境变量中的凭据。
+- [[Prometheus 告警 → ntfy 手机推送]]：看 Alertmanager 如何把同一条告警分别投递给 ntfy 和 Hermes。
+- [[Lightpanda 安装与使用#接入 Hermes|Lightpanda 接入 Hermes]]：动态路由可以热加载，不代表浏览器引擎设置也会立即生效。
+
+## 参考资料
+
+- [Hermes 官方文档：Webhooks](https://hermesagent.com/docs/zh-Hans/user-guide/messaging/webhooks)

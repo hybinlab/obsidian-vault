@@ -1,12 +1,11 @@
 ---
-publish: true
 tags:
   - Loki
   - LogQL
 cssclasses:
   - Loki
+type: 学习笔记
 ---
-
 来源：https://grafana.com/docs/loki/latest/query/template_functions/
 
 模板函数用于 `line_format`（重写日志行）和 `label_format`（改写标签），语法是 Go text/template，详见 [[LogQL 日志查询]]。
@@ -212,3 +211,12 @@ epoch 字段转日期（官方示例）：
 - 抓取摘要里 `hasSuffix` 的示例写成 `hasSuffix .err "Timeout"`，与签名 `hasSuffix(suffix, src)` 的参数顺序相反，以签名为准。
 - 官方页面里 `floor` / `ceil` 的输出写成 `123.0` / `124.0`，实际输出格式请实测。
 - 模板逐行在查询时执行，数据量大时有开销，放在行过滤之后。
+
+
+## 相关笔记
+
+- [[监控告警链路追踪/日志/LogQL 查询示例]]
+- [[监控告警链路追踪/日志/Loki 概述]]
+## 参考资料
+
+- [LogQL template functions](https://grafana.com/docs/loki/latest/query/template_functions/)

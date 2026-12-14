@@ -1,12 +1,11 @@
 ---
-publish: true
 tags:
   - Loki
   - 部署
 cssclasses:
   - Loki
+type: SOP
 ---
-
 来源：https://grafana.com/docs/loki/latest/get-started/quick-start/tutorial/
 
 用 Docker Compose 在本机跑通 **Alloy → Loki → Grafana** 的最小链路，并用 LogQL 查询示例应用（greenhouse）的日志。概念见 [[Loki 概述]]，语法见 [[LogQL 日志查询]]、[[LogQL 指标查询]]。

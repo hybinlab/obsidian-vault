@@ -1,12 +1,11 @@
 ---
-publish: true
 tags:
   - Loki
   - LogQL
 cssclasses:
   - Loki
+type: 学习笔记
 ---
-
 来源：https://grafana.com/docs/loki/latest/query/log_queries/
 
 ## 结构
@@ -281,3 +280,16 @@ Go RE2 语法，必须使用**命名子匹配** `(?P<name>re)`。
 ## 待补充
 
 - 抓取摘要里没有出现但官方页面可能有的内容：流选择器的"至少一个非空匹配器"规则、`|>` 模式匹配过滤、`ip()` 过滤、`distinct`、模板函数完整列表。
+
+
+## 相关笔记
+
+- [[监控告警链路追踪/日志/LogQL 指标查询]]
+- [[监控告警链路追踪/日志/LogQL 查询最佳实践]]
+- [[监控告警链路追踪/日志/LogQL 查询示例]]
+- [[监控告警链路追踪/日志/LogQL 模板函数]]
+- [[监控告警链路追踪/日志/Loki 快速上手教程]]
+- [[监控告警链路追踪/日志/Loki 概述]]
+## 参考资料
+
+- [LogQL log queries](https://grafana.com/docs/loki/latest/query/log_queries/)

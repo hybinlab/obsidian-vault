@@ -1,3 +1,9 @@
+---
+tags:
+  - github
+type: SOP
+---
+
 使用 SSH Key 可以让 Linux 服务器免用户名、密码或 PAT 访问 GitHub，适用于 `git clone`、`git pull`、`git push` 等操作。
 
 ### **1. 生成 SSH 密钥**

@@ -1,9 +1,11 @@
 ---
+type: 排障记录
 tags:
-  - ansible
-  - 排障
-publish: true
+  - Ansible
+  - Docker
+  - 部署
 ---
+
 > 日期：2026-09-08 背景：[[ansible/Ansible 实战练习清单.md]] 第九关，写 `docker-host.yml` 把裸 Ubuntu 24.04（noble）自动配置成 Docker Host 的过程中，实际踩到的坑。
 
 ---
@@ -84,6 +86,8 @@ publish: true
 
 ## 相关笔记
 
+
 - [[ansible/Ansible 实战练习清单.md]] — 第九关，这份踩坑记录对应的练习
 - [[ansible/Playbook/Ansible Playbook 编写.md]] — 幂等性、state 概念
 - [[ansible/Ansible CLI.md]] — `-C` 检查模式的说明
+- [[速查手册/Node 版本管理器命令笔记.md]] — fnm 与 nvm 命令及安装路径

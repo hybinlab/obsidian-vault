@@ -1,8 +1,8 @@
 ---
+type: 排障记录
 tags:
-  - ansible
-  - 排障
-publish: true
+  - Ansible
+  - 安装
 ---
 
 > 日期：2026-09-01 背景：在 VM 上安装 ansible 过程中的实际问题
@@ -82,3 +82,9 @@ publish: true
 - pipx 是隔离工具，装 pipx 本身也要走系统包管理器
     
 - 遇到问题先找根源，不要用 hack 绕过去
+
+## 相关笔记
+
+
+- [[ansible/Ansible 实战练习清单.md]] — 安装问题与实战环境准备
+- [[ansible/Ansible 安装指南（Ubuntu）.md]] — pipx 安装 ansible-core 的 SOP

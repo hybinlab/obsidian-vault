@@ -1,7 +1,11 @@
 ---
 tags:
+  - VPN
+  - VPS
   - 部署
+type: SOP
 ---
+
 # VLESS + Reality 自建节点部署文档
 
 > 环境：搬瓦工 VPS / Ubuntu 24.04 / 3X-UI 面板
@@ -114,3 +118,7 @@ iptables -L INPUT -n
 - 节点协议为 Xray 内核，PassWall 过滤模式保持 **Xray**
 - 搬瓦工后台无防火墙管理界面，端口管理在系统内用 iptables 操作
 - 推荐定期执行 `x-ui update` 保持面板版本最新
+
+## 相关笔记
+
+- [[主流 VPN 协议指南]] — 对照 VLESS 等代理协议与 WireGuard 等 VPN 隧道的用途。

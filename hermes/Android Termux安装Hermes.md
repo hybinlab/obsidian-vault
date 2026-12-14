@@ -1,6 +1,9 @@
 ---
-publish: true
+type: SOP
+tags:
+  - Hermes
 ---
+
 ## Android / Termux
 
 通过 [Termux](https://termux.dev/) 在 Android 手机上直接运行 Hermes Agent 的测试路径。
@@ -175,7 +178,10 @@ pkg install clang rust make pkg-config libffi openssl
 * browser 自动化设置有意被跳过
 * 只有 `.[termux]` 和 `.[termux-all]` 为测试通过的 Android 捆绑包
 
-### 相关信息
+### 相关笔记
 
-* [安装指南](/docs/zh-Hans/getting-started/installation)
-* [快速开始](/docs/zh-Hans/getting-started/quickstart)
+- [[安装指南 (Installation)|Hermes 安装指南]]：桌面与服务器环境的安装方式。
+
+## 参考资料
+
+- Hermes 官方文档：[快速开始](https://hermesagent.com/docs/zh-Hans/getting-started/quickstart)。

@@ -1,7 +1,9 @@
 ---
 publish: true
+type: 学习笔记
+tags:
+  - Alloy
 ---
-
 承接 [[监控告警链路追踪/Alloy/Alloy 运算符.md]]，Expression 的第三种构成元素是函数调用（第四种是组件引用，前面笔记都覆盖过了）。
 
 ## 函数调用的求值流程
@@ -91,3 +93,10 @@ final_config = {
 - [[监控告警链路追踪/Alloy/Alloy 数据类型.md]] — 基础类型、Secret、Capsule
 - [[监控告警链路追踪/Alloy/Alloy 运算符.md]] — 算术/比较/逻辑/访问运算符
 - [[监控告警链路追踪/Alloy/Alloy 组件配置规则.md]] — 组件导出值、依赖图求值顺序
+- [[监控告警链路追踪/Alloy/Alloy 采集 Prometheus 指标]]
+- [[监控告警链路追踪/Alloy/Grafana Alloy 概述]]
+- [[监控告警链路追踪/Alloy/实践/Alloy 接入 MySQL 指标]]
+
+## 参考资料
+
+- [Grafana Alloy 文档](https://grafana.com/docs/alloy/latest/)

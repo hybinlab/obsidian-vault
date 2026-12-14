@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - Playbook
 ---
+
 ## Conditionals（when 条件判断）
 
 `when` 用来控制一个 Task **要不要执行**。条件不满足时，Ansible 直接跳过这个 task（显示 `skipping`），不会尝试执行，也不会去检查目标状态——这是 [[ansible/Playbook/Ansible Playbook 进阶主题索引.md]] 中的第八个进阶主题。
@@ -337,6 +341,15 @@ changed: [hybin]        # ← 条件判断为 true，正常执行
 
 ## 相关笔记
 
+
 - [[ansible/Playbook/Ansible Playbook 进阶主题索引.md]] — 其他进阶主题一览
 - [[ansible/Playbook/Ansible Templating.md]] — Jinja2 基础语法（`when` 表达式本质是 Jinja2 表达式）
 - [[ansible/Playbook/Ansible Playbook 编写.md]] — 幂等性、state 概念
+- [[ansible/Ansible 实战练习清单.md]] — 条件判断练习
+- [[ansible/Playbook/Ansible Loops.md]] — when 与 loop 组合
+- [[ansible/Playbook/Ansible Register.md]] — 根据任务结果分支
+
+## 参考资料
+
+
+- [Conditionals](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_conditionals.html)

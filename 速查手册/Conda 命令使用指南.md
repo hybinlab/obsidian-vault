@@ -1,3 +1,10 @@
+---
+type: 学习笔记
+tags:
+  - Python
+  - 开发环境
+---
+
 ## 目录
 
 * [简介](#%E7%AE%80%E4%BB%8B)
@@ -393,3 +400,11 @@ Conda是一个强大的环境管理工具，通过合理使用这些命令，您
 4. 提高开发效率
 
 建议您根据项目需求选择合适的命令组合，并建立标准化的环境管理流程。
+
+## 相关笔记
+
+- [[uv 常用命令]] — 用 uv 创建 Python 虚拟环境和安装依赖时，对照这里的 Conda 命令。
+
+## 参考资料
+
+- [Conda 命令参考：环境、软件包与配置](https://docs.conda.io/projects/conda/en/stable/commands/index.html)

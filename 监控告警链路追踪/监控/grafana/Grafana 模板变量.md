@@ -4,6 +4,7 @@ tags:
   - Grafana
   - 模板变量
   - Dashboard
+type: 学习笔记
 ---
 来源：[Prometheus Book - Grafana 模板化 Dashboard](https://yunlzheng.gitbook.io/prometheus-book/part-ii-prometheus-jin-jie/grafana/templating)
 

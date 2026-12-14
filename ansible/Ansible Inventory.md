@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - 配置管理
 ---
+
 ## 配置文件位置
 
 默认：`/etc/ansible/hosts`
@@ -98,3 +102,15 @@ all:
 - 用 `children` 语法把多个组归到一个"父组"（元组），实现层级结构；一个组可以属于多个父组，但为了继承关系清晰可预测，建议每个组只挂一个父组
 - **变量**可以设在主机级（单个节点）或组级（整组统一，如登录用户名），子组变量会覆盖父组变量
 - 建好后用 `ansible-inventory --list`（或 `--graph`）验证结构是否符合预期，再用 `ansible all -m ping` 测试连通性
+
+## 相关笔记
+
+
+- [[ansible/Ansible 概念.md]] — Inventory 在 Ansible 中的定位
+- [[ansible/Ansible 实战练习清单.md]] — Inventory 与连通性练习
+- [[ansible/Playbook/Ansible Playbook 编写.md]] — Play 的目标主机来自 Inventory
+
+## 参考资料
+
+
+- [How to build your inventory](https://docs.ansible.com/projects/ansible/latest/inventory_guide/intro_inventory.html)

@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - Playbook
 ---
+
 ## ansible-playbook 剧本执行
 
 `ansible-playbook` 是执行 Ansible **Playbook** 的核心工具，用于配置管理、应用部署、故障排查等复杂场景。相比 `ansible` 临时命令，Playbook 支持更复杂的逻辑、条件、循环和变量。
@@ -330,3 +334,16 @@ ansible-playbook site.yml -f 20
 - **版本控制**：将 playbook 纳入 Git，便于追踪变更和回滚
 - **测试环境**：在生产环境前，先在测试环境验证 playbook
 - **日志记录**：用 `-vvv` 或配置日志输出，便于事后审计
+
+## 相关笔记
+
+
+- [[ansible/Ansible 概念.md]] — Ansible 工具总览
+- [[ansible/Ansible 实战练习清单.md]] — Playbook 执行练习
+- [[ansible/Playbook/Ansible Playbook 编写.md]] — Playbook 语法与执行命令的关系
+
+## 参考资料
+
+
+- [ansible-playbook](https://docs.ansible.com/projects/ansible/latest/cli/ansible-playbook.html)
+- [Working with command line tools](https://docs.ansible.com/projects/ansible/latest/command_line_tools.html)

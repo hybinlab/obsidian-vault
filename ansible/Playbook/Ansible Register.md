@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - Playbook
 ---
+
 ## Register（捕获任务结果）
 
 `register` 把一个 task 的执行结果存进一个变量，供后续 task 使用——这是 Ansible 里"上一步做了什么、结果怎样"传递给"下一步该怎么做"的核心机制，`when` 条件分支、循环结果处理都建立在它上面。
@@ -112,6 +116,15 @@ when: service_status is changed
 
 ## 相关笔记
 
+
 - [[ansible/Playbook/Ansible Conditionals.md]] — register 结果配合 when 分支判断，及 is failed/succeeded/skipped/changed 语法
 - [[ansible/Playbook/Ansible Loops.md]] — 循环中使用 register，results 数组的用法
 - [[ansible/Ansible 模块.md]] — command vs shell，两者都不幂等，常用 register 配合处理
+- [[ansible/Ansible 实战练习清单.md]] — register 实战练习
+- [[ansible/Playbook/Ansible Playbook 进阶主题索引.md]] — 进阶主题索引
+
+## 参考资料
+
+
+- [Using variables — registering variables](https://docs.ansible.com/projects/ansible/latest/user_guide/playbooks_variables.html)
+- [Conditionals](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_conditionals.html)

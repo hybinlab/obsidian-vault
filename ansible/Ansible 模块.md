@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - 模块
 ---
+
 ## 常用模块速查
 
 实际工作中常用的也就十来个。不必死记模块列表，记住查询方法最重要：
@@ -61,3 +65,16 @@ ansible-doc -s 模块名
 **判断标准**：没用到管道/重定向这些 shell 语法时，一律用 `command`（更安全）；只有确实需要 shell 特性时才用 `shell`。
 
 两者都不是幂等的（每次执行都显示 `changed`），需要用 `changed_when` 手动修正判断逻辑，或者优先考虑有没有对应的声明式模块可以替代（比如 `useradd` 该用 `user` 模块），详见 [[ansible/Playbook/Ansible Playbook 编写.md]] 的幂等性小节。
+
+## 相关笔记
+
+
+- [[ansible/Ansible 概念.md]] — Ansible 核心概念
+- [[ansible/Ansible 实战练习清单.md]] — 模块与幂等性练习
+- [[ansible/Playbook/Ansible Register.md]] — 命令模块结果的捕获与判断
+- [[ansible/Playbook/Ansible Templating.md]] — template 模块使用 Jinja2 模板
+
+## 参考资料
+
+
+- [Using Ansible modules and plugins](https://docs.ansible.com/projects/ansible/latest/module_plugin_guide/index.html)

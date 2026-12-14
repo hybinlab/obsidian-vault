@@ -1,14 +1,11 @@
 ---
 publish: true
+cssclasses:
+type: SOP
 tags:
   - Alloy
-  - Prometheus
-  - PostgreSQL
-  - homelab
-cssclasses:
-  - Alloy
+  - 配置
 ---
-
 database 机器在 node + mysql 的基础上把 `postgres_exporter` 也并进同一个 Alloy 进程，复用 [[监控告警链路追踪/Alloy/实践/Alloy 接入 MySQL 指标.md]] 里那套凭据注入和 `instance` 标签唯一性踩坑经验。
 
 ## 前置：PostgreSQL 这边的监控账号

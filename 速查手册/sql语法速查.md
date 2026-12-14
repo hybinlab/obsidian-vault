@@ -1,3 +1,9 @@
+---
+type: 学习笔记
+tags:
+  - SQL
+---
+
 ### 一些最重要的 SQL 命令
 
 * **SELECT** - 从数据库中提取数据
@@ -420,3 +426,8 @@ SQL 中，我们有如下约束：
 
 
 \
+
+## 参考资料
+
+- [PostgreSQL：SQL 命令参考](https://www.postgresql.org/docs/current/sql-commands.html)
+- [Microsoft SQL Server：SELECT TOP 语法](https://learn.microsoft.com/en-us/sql/t-sql/queries/top-transact-sql)

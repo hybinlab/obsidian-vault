@@ -1,9 +1,8 @@
 ---
-title: Codex 常用命令
 tags:
   - Codex
   - 命令笔记
-updated: 2026-11-03
+type: 学习笔记
 ---
 
 # Codex 常用命令

@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - Playbook
 ---
+
 ## Playbook 编写基础
 
 Playbook 是用 YAML 编写的配置管理"剧本"。这篇笔记讲**怎么写** Playbook（YAML 结构、Play/Task 语法）；`ansible-playbook` 命令怎么**执行**它见 [[ansible/Playbook/Ansible Playbook.md]]。
@@ -183,7 +187,20 @@ ansible-lint site.yml
 
 ## 相关笔记
 
+
 - [[ansible/Playbook/Ansible Playbook.md]] — `ansible-playbook` 命令的执行参数（标签、检查模式、权限提升）
 - [[ansible/Ansible 模块.md]] — 常用模块速查
 - [[ansible/Ansible Inventory.md]] — hosts 对应的主机清单配置
 - [[ansible/Ansible Galaxy.md]] — Collection 和 Role，FQCN 命名空间的来源
+- [[ansible/Ansible 概念.md]] — Playbook 在 Ansible 中的定位
+- [[ansible/Ansible 实战练习清单.md]] — Playbook 编写练习
+- [[ansible/Playbook/Ansible Playbook 进阶主题索引.md]] — 进阶主题索引
+- [[ansible/Playbook/Ansible Templating.md]] — Jinja2 模板语法
+- [[ansible/Playbook/Ansible Conditionals.md]] — when 条件判断
+- [[ansible/踩坑记录/Docker & fnm 部署踩坑记录.md]] — 实际部署中的幂等性与检查模式问题
+
+## 参考资料
+
+
+- [Creating a playbook](https://docs.ansible.com/projects/ansible/latest/getting_started/get_started_playbook.html)
+- [Using Ansible playbooks](https://docs.ansible.com/projects/ansible/latest/playbook_guide/)

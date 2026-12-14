@@ -1,13 +1,11 @@
 ---
 publish: true
+cssclasses:
+type: SOP
 tags:
   - Alloy
-  - Prometheus
-  - homelab
-cssclasses:
-  - Alloy
+  - 配置
 ---
-
 database 机器从"独立装 mysqld_exporter"（旧方案见 [[mysql部署prometheus]]）迁移到 Alloy 内置 `prometheus.exporter.mysql`，跟这台机器的 node 指标合并成一个 Alloy 进程，复用 [[监控告警链路追踪/Alloy/实践/Alloy 接入 Prometheus 实战记录.md]] 里踩过的坑（尤其是 `instance` 标签唯一性那个）。
 
 ## 前置：MySQL 这边先建一个最小权限的监控账号

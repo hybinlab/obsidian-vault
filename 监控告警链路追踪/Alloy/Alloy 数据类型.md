@@ -1,7 +1,9 @@
 ---
 publish: true
+type: 学习笔记
+tags:
+  - Alloy
 ---
-
 承接 [[监控告警链路追踪/Alloy/Alloy 配置语法入门.md]] 里 Expression 一节提到的"字面值"，这里展开 Alloy 语法支持的具体类型。
 
 ## 基础类型
@@ -113,3 +115,13 @@ prometheus.scrape "default" {
 
 - [[监控告警链路追踪/Alloy/Alloy 配置语法入门.md]] — Block/Attribute/Component/Expression
 - [[监控告警链路追踪/Alloy/Alloy 组件配置规则.md]] — 参数校验、依赖图
+- [[监控告警链路追踪/Alloy/Alloy 函数调用]]
+- [[监控告警链路追踪/Alloy/Alloy 构建 Pipeline]]
+- [[监控告警链路追踪/Alloy/Alloy 运算符]]
+- [[监控告警链路追踪/Alloy/Grafana Alloy 概述]]
+- [[监控告警链路追踪/Alloy/实践/Alloy 接入 MySQL 指标]]
+- [[监控告警链路追踪/Alloy/实践/Alloy 接入 PostgreSQL 指标]]
+
+## 参考资料
+
+- [Grafana Alloy 文档](https://grafana.com/docs/alloy/latest/)

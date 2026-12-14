@@ -1,3 +1,9 @@
+---
+type: 学习笔记
+tags:
+  - VPN
+  - 网络配置
+---
 
 ## 核心概念
 
@@ -205,3 +211,14 @@ rules:
   - GEOIP,CN,DIRECT,no-resolve
   - MATCH,漏网之鱼
 ```
+
+## 相关笔记
+
+- [[Clash 云服务器安装指南]] — 在服务器上加载配置并验证代理端口。
+- [[Clash&Mihomo 规则配置完全指南]] — 查匹配顺序、策略组和规则集的写法。
+- [[DNS泄露检测]] — 配置好 DNS 后，检查客户端请求实际发往哪里。
+
+## 参考资料
+
+- [Mihomo 配置总览](https://wiki.metacubex.one/config/)
+- [Mihomo DNS 配置：上游解析器与 Fake-IP](https://wiki.metacubex.one/config/dns/)

@@ -1,13 +1,12 @@
 ---
-publish: true
 tags:
   - Loki
   - LogQL
   - 最佳实践
 cssclasses:
   - Loki
+type: 学习笔记
 ---
-
 来源：https://grafana.com/docs/loki/latest/query/bp-query/
 
 核心思路：Loki 只索引标签，所以**先用时间和标签缩小范围，再过滤内容，最后才解析**。
@@ -122,3 +121,15 @@ groups:
 - 「每天一个索引文件」来自官方页面摘要，实际取决于 schema 的 index period 配置。
 - 第 2、3 条的「差」示例是我构造的，官方页面摘要只给出了正向示例和文字描述。
 - 「pattern 比 regexp 轻」是我的经验判断，不是这个页面的内容，未查证。
+
+
+## 相关笔记
+
+- [[监控告警链路追踪/日志/LogQL 查询示例]]
+- [[监控告警链路追踪/日志/Loki 快速上手教程]]
+- [[监控告警链路追踪/日志/Loki 标签最佳实践]]
+- [[监控告警链路追踪/日志/Loki 概述]]
+## 参考资料
+
+- [LogQL query best practices](https://grafana.com/docs/loki/latest/query/bp-query/)
+- [LogQL log queries](https://grafana.com/docs/loki/latest/query/log_queries/)

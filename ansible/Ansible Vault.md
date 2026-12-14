@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - 安全
 ---
+
 ## Ansible Vault 加密敏感数据
 
 `ansible-vault` 用于加密 Playbook、变量文件中的敏感数据（密码、API 密钥、证书等），使其可以安全地纳入版本控制（Git）。
@@ -207,3 +211,9 @@ echo '.vault_pass' >> .gitignore
 - 密码文件要设权限 `600`，并加入 `.gitignore`
 - 团队协作用 Vault ID 分级，避免所有人共用一个密钥
 - 定期 `rekey`，尤其在团队成员离职后
+
+## 参考资料
+
+
+- [Protecting sensitive data with Ansible vault](https://docs.ansible.com/projects/ansible/latest/vault_guide/index.html)
+- [ansible-vault](https://docs.ansible.com/projects/ansible/latest/cli/ansible-vault.html)

@@ -1,6 +1,10 @@
 ---
-publish: true
+type: 学习笔记
+tags:
+  - Ansible
+  - 配置管理
 ---
+
 ## ansible-pull 拉取式架构
 
 `ansible-pull` 将 Ansible 的默认**推送架构**（Push：控制节点推送任务到受管节点）转变为**拉取架构**（Pull：受管节点主动拉取 Playbook 并执行），实现更高的可扩展性和去中心化管理。
@@ -280,3 +284,14 @@ A:
 - **日志聚合**：用 fetch 模块或日志系统（ELK）收集执行结果
 - **测试**：在小规模环境先验证，再推向生产
 - **监控告警**：监控 cron 执行状态、git 更新、playbook 失败等
+
+## 相关笔记
+
+
+- [[ansible/Ansible 概念.md]] — Ansible 执行架构总览
+
+## 参考资料
+
+
+- [ansible-pull](https://docs.ansible.com/projects/ansible/latest/cli/ansible-pull.html)
+- [Using Ansible playbooks](https://docs.ansible.com/projects/ansible/latest/playbook_guide/)

@@ -1,12 +1,11 @@
 ---
 publish: true
-tags:
-  - 日志
-  - 部署
 cssclasses:
+type: SOP
+tags:
   - Alloy
+  - 部署
 ---
-
 对应 [[监控告警链路追踪/Alloy/Grafana Alloy 概述.md]] 里"部署方式回顾"那节，多台机器批量部署时才划算，单机没必要用这个。
 
 ## Playbook
@@ -52,6 +51,8 @@ sudo systemctl status alloy.service
 对应 homelab 的场景：如果以后要给多台机器批量装 Alloy（比如触发了"多节点"这个部署条件），这个 role 就是比手动 SSH 一台台装更省事的方式——正好也符合在 [[SRE/SRE 学习路径.md]] 里给 Ansible 定的角色："配置管理，装软件配置"。现在 homelab 只有单台机器采集日志，用不上，走 [[监控告警链路追踪/Alloy/安装/Alloy 安装 - Docker.md]] 更简单。
 
 ## 相关笔记
+
+- [[监控告警链路追踪/Alloy/实践/Ansible 批量部署 Alloy 实战记录]]
 
 - [[监控告警链路追踪/Alloy/Grafana Alloy 概述.md]] — 部署方式总览、当前场景判断
 - [[ansible/Ansible 概念.md]] — playbook/role 基础

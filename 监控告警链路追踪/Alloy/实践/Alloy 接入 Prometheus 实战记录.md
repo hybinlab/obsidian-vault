@@ -1,13 +1,11 @@
 ---
 publish: true
+cssclasses:
+type: 排障记录
 tags:
   - Alloy
-  - Prometheus
-  - homelab
-cssclasses:
-  - Alloy
+  - 排障
 ---
-
 把本机 systemd alloy 的指标推到 docker-host（`.1`）上 Prometheus 的实战记录，对应 [[监控告警链路追踪/Alloy/Alloy 采集 Prometheus 指标.md]] 配方落地。过程踩了三个坑，全记下来下次别再踩。
 
 ## 最终结果
@@ -193,6 +191,10 @@ discovery.relabel "unix_job" {
 WAL 增长 ≠ batch 已发——只看 WAL 容易误判"还没发"，要结合 `bytes_total` 一起看。
 
 ## 相关笔记
+
+- [[监控告警链路追踪/Alloy/实践/Ansible 批量部署 Alloy 实战记录]]
+
+- [[监控告警链路追踪/Alloy/实践/Alloy 采集 Loki 日志实战记录]]
 
 - [[监控告警链路追踪/Alloy/Alloy 采集 Prometheus 指标.md]] — 笔记配方来源
 - [[监控告警链路追踪/Alloy/Alloy 构建 Pipeline.md]] — Pipeline 模式

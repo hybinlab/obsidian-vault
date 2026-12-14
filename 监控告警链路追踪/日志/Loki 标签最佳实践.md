@@ -1,12 +1,11 @@
 ---
-publish: true
 tags:
   - Loki
   - 最佳实践
 cssclasses:
   - Loki
+type: 学习笔记
 ---
-
 来源：https://grafana.com/docs/loki/latest/get-started/labels/bp-labels/
 
 Loki 只索引标签，**每一种标签值组合就是一个独立的日志流（stream）**。标签设计得好不好，直接决定索引大小、chunk 大小和查询速度。相关：[[Loki 概述]]、[[LogQL 查询最佳实践]]。
@@ -105,3 +104,9 @@ accountId      13               25016
 3. 是否有人经常按它查询？
 4. 能否用 `|= "level=error"` 代替 `level="error"`？
 5. 采集端会不会偷偷加标签？用 `--analyze-labels` 检查。
+
+
+## 参考资料
+
+- [Loki labels](https://grafana.com/docs/loki/latest/get-started/labels/)
+- [Loki label best practices](https://grafana.com/docs/loki/latest/get-started/labels/bp-labels/)

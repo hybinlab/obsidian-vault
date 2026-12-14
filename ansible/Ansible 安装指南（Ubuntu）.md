@@ -1,6 +1,10 @@
 ---
-publish: true
+type: SOP
+tags:
+  - Ansible
+  - 安装
 ---
+
 > 日期：2026-09-01 环境：Ubuntu 目标：在 Ubuntu 上通过 pipx 全局安装 ansible-core
 
 ---
@@ -80,3 +84,8 @@ sudo apt remove pipx
 ansible-galaxy collection install community.general
 ```
 
+## 相关笔记
+
+
+- [[ansible/Ansible 概念.md]] — Ansible 基础概念
+- [[ansible/踩坑记录/Ansible pipx 安装踩坑记录.md]] — pipx 安装 ansible-core 的实际踩坑

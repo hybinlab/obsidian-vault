@@ -1,12 +1,11 @@
 ---
-publish: true
 tags:
   - Alloy
   - Loki
 cssclasses:
   - Alloy
+type: 学习笔记
 ---
-
 `loki.*` 命名空间下所有组件的索引，按"数据源 → 处理 → 输出"分类，前面几篇笔记已经具体用到的会标注链接，没细讲的先记一句话作用，用到再展开。
 
 ## 数据源类（`loki.source.*`）：从哪读日志
@@ -57,3 +56,10 @@ cssclasses:
 
 - [[Alloy 采集日志发送到 Loki]]
 - [[Alloy 处理日志（多阶段 Pipeline）]]
+- [[监控告警链路追踪/日志/Loki 快速上手教程]]
+- [[监控告警链路追踪/日志/Loki 概述]]
+
+## 参考资料
+
+- [Grafana Alloy：组件参考](https://grafana.com/docs/alloy/latest/reference/components/)
+- [Grafana Alloy 文档](https://grafana.com/docs/alloy/latest/)

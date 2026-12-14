@@ -2,6 +2,7 @@
 publish: true
 tags:
   - 部署
+type: SOP
 ---
 > 监控栈运行在 LXC 101 (docker-host)，采集所有 VM 和 LXC 的系统指标。
 

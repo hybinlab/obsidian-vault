@@ -1,7 +1,9 @@
 ---
 publish: true
+type: 学习笔记
+tags:
+  - Alloy
 ---
-
 承接 [[监控告警链路追踪/Alloy/Grafana Alloy 概述.md]] 里提到的 Component/Pipeline 概念，这里整理配置语言本身的三个基础元素：**Block、Attribute、Expression**，并配上官方文档里的实际例子。
 
 ## Block（块）与 Attribute（属性）
@@ -171,3 +173,15 @@ prometheus.scrape "app" {
 - 官方 Tutorials（逐步搭建完整采集 pipeline）
 - 标准库函数参考（`sys.env`、`encoding.from_json` 等内置函数全集）
 - CLI `alloy fmt`（格式化工具）
+
+
+## 相关笔记
+
+- [[监控告警链路追踪/Alloy/Alloy 数据类型]]
+- [[监控告警链路追踪/Alloy/Alloy 构建 Pipeline]]
+- [[监控告警链路追踪/Alloy/Alloy 组件配置规则]]
+
+## 参考资料
+
+- [Grafana Alloy 文档](https://grafana.com/docs/alloy/latest/)
+- [Grafana Alloy 组件参考](https://grafana.com/docs/alloy/latest/reference/components/)

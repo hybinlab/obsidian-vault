@@ -1,12 +1,11 @@
 ---
 publish: true
-tags:
-  - 部署
-  - 日志
 cssclasses:
+type: SOP
+tags:
   - Alloy
+  - 部署
 ---
-
 对应 [[监控告警链路追踪/Alloy/Grafana Alloy 概述.md]] 里"部署方式回顾"，这是不用容器、直接在宿主机上装成系统服务的方式——采集宿主机本身（journal、`/var/log`）的场景比 Docker 更方便，见概述笔记里"要采集宿主机本身用系统服务更方便处理权限和路径"那条判断。
 
 ## Debian / Ubuntu（apt）

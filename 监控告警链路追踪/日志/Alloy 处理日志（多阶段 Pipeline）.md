@@ -1,12 +1,11 @@
 ---
-publish: true
 tags:
   - Alloy
   - Loki
 cssclasses:
   - Alloy
+type: 学习笔记
 ---
-
 对应官方 Processing logs 教程。 [[Alloy 采集日志发送到 Loki]] 讲的是"怎么把日志采进来"，这篇讲**日志到了 Alloy 之后怎么加工**——`loki.process` 内部怎么叠多个 `stage.*`，从一条原始 JSON 日志里解析字段、改时间戳、按条件丢弃、打标签、替换最终写入内容。
 
 ## 核心概念：提取映射表（extracted map）
@@ -162,3 +161,9 @@ loki.write "local_loki" {
 
 - [[Alloy 采集日志发送到 Loki]] — homelab 实际部署的采集配置
 - [[监控告警链路追踪/Alloy/Alloy 构建 Pipeline.md]] — pipeline 的通用模式
+- [[监控告警链路追踪/日志/Alloy Loki 组件总览]]
+- [[监控告警链路追踪/日志/Loki 概述]]
+## 参考资料
+
+- [Grafana Alloy：loki.process](https://grafana.com/docs/alloy/latest/reference/components/loki.process/)
+- [Grafana Alloy 文档](https://grafana.com/docs/alloy/latest/)

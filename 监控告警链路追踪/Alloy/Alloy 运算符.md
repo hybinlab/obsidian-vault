@@ -1,7 +1,9 @@
 ---
 publish: true
+type: 学习笔记
+tags:
+  - Alloy
 ---
-
 承接 [[监控告警链路追踪/Alloy/Alloy 数据类型.md]]，Expression 除了字面值/组件引用/函数调用，还能用运算符组合出动态值。
 
 ## 运算符分类
@@ -69,3 +71,10 @@ prometheus.scrape "dynamic" {
 
 - [[监控告警链路追踪/Alloy/Alloy 数据类型.md]] — number/string/array/object 等基础类型
 - [[监控告警链路追踪/Alloy/Alloy 组件配置规则.md]] — 组件引用、依赖图求值顺序
+- [[监控告警链路追踪/Alloy/Alloy 函数调用]]
+- [[监控告警链路追踪/Alloy/Grafana Alloy 概述]]
+- [[监控告警链路追踪/Alloy/实践/Alloy 接入 MySQL 指标]]
+
+## 参考资料
+
+- [Grafana Alloy 文档](https://grafana.com/docs/alloy/latest/)

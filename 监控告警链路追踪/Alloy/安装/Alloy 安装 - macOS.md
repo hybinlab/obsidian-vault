@@ -1,12 +1,11 @@
 ---
 publish: true
-tags:
-  - 部署
-  - 日志
 cssclasses:
+type: SOP
+tags:
   - Alloy
+  - 部署
 ---
-
 对应 [[监控告警链路追踪/Alloy/Grafana Alloy 概述.md]] 里"部署方式回顾"那节，本地开发机调试配置语法用，不是给生产环境用的。
 
 ## 安装

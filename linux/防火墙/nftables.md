@@ -50,9 +50,6 @@ systemctl enable --now nftables
 ## 相关笔记
 
 - [[防火墙/firewalld]]
-
-## 相关笔记
-
 - [[防火墙/ufw]]
 
 ## 参考资料

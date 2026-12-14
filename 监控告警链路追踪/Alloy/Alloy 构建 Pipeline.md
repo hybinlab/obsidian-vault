@@ -1,9 +1,9 @@
 ---
 publish: true
+type: 学习笔记
 tags:
   - Alloy
 ---
-
 前面几篇笔记（[[监控告警链路追踪/Alloy/Alloy 配置语法入门.md]]、[[监控告警链路追踪/Alloy/Alloy 组件配置规则.md]]）讲的是单个组件怎么写、组件之间怎么引用。这篇是把散落的组件串成一条**真正干活的采集链路**，对应 get-started 最后一步。
 
 ## Pipeline 的本质
@@ -198,3 +198,14 @@ Pipeline 没有独立语法，就是组件靠 `forward_to`/属性引用手工连
 - [[监控告警链路追踪/Alloy/Grafana Alloy 概述.md]]
 - [[监控告警链路追踪/Alloy/Alloy 组件配置规则.md]] — 依赖图与循环引用防护
 - [[监控告警链路追踪/Alloy/Alloy 数据类型.md]] — Secret 类型
+- [[监控告警链路追踪/Alloy/Alloy 组件控制器与生命周期]]
+- [[监控告警链路追踪/Alloy/Alloy 自定义组件]]
+- [[监控告警链路追踪/Alloy/Alloy 采集 Prometheus 指标]]
+- [[监控告警链路追踪/Alloy/实践/Alloy 接入 Prometheus 实战记录]]
+- [[监控告警链路追踪/Alloy/实践/Alloy 采集 Loki 日志实战记录]]
+- [[监控告警链路追踪/日志/Alloy 处理日志（多阶段 Pipeline）]]
+- [[监控告警链路追踪/日志/Alloy 采集日志发送到 Loki]]
+## 参考资料
+
+- [Grafana Alloy 文档](https://grafana.com/docs/alloy/latest/)
+- [Grafana Alloy 组件参考](https://grafana.com/docs/alloy/latest/reference/components/)

@@ -1,3 +1,10 @@
+---
+type: 学习笔记
+tags:
+  - Python
+  - 开发环境
+---
+
 ## 环境管理
 
 | 命令 | 说明 |
@@ -34,3 +41,11 @@ uv venv
 source .venv/bin/activate
 uv pip install -r requirements.txt
 ```
+
+## 相关笔记
+
+- [[Conda 命令使用指南]] — 如果项目使用 environment.yml，从这里查环境创建和导出命令。
+
+## 参考资料
+
+- [uv 命令参考：venv、pip 与 run](https://docs.astral.sh/uv/reference/cli/)
