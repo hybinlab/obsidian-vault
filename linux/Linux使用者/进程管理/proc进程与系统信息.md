@@ -48,6 +48,8 @@ ls -l /proc/1234/fd
 **记忆**：`/proc/<PID>/` 看进程，`/proc` 下其他条目常用于查看系统或内核信息。**条目内容和访问权限可能受内核版本、配置及用户权限影响。
 
 
+为什么容器里的 `ps` 看到的进程更少？见 [[linux/虚拟化/PID Namespace|PID 命名空间与 /proc 实验]]。
+
 ## 参考资料
 
 - [proc(5) 手册](https://man7.org/linux/man-pages/man5/proc.5.html)

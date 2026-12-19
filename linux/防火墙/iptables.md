@@ -91,6 +91,8 @@ iptables-restore < /etc/sysconfig/iptables
 
 ## 相关笔记
 
+- [[容器网络 NAT：出站伪装与端口映射]]：按连接方向理解 NAT 链。
+
 - [[防火墙/firewalld]]
 - [[防火墙/ufw]]
 

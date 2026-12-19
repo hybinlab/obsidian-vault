@@ -38,7 +38,7 @@ Linux 启动阶段的简要说明见 [[linux/Linux系统管理员/启动/Linux �
 | `.path` | 监视文件或目录变化并触发 unit | 文件变化时启动任务 |
 | `.mount` / `.automount` | 管理挂载/按需挂载 | 挂载点名称与路径有关 |
 | `.device` / `.swap` | 表示设备或交换空间 | 常由设备状态、配置生成 |
-| `.slice` / `.scope` | 组织和管理进程组及资源 | 与 cgroup 资源管理有关 |
+| `.slice` / `.scope` | 组织和管理进程组及资源 | 见 [[cgroup v2（控制组）]] |
 
 不必一开始背完所有类型；学习服务管理时先掌握 `.service`、`.target`，再认识 `.socket` 和 `.timer` 即可。
 

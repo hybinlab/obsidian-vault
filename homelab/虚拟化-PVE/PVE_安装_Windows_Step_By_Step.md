@@ -13,6 +13,8 @@ publish: true
 
 ### 创建虚拟机
 
+机型和代理的选择依据见 [[PVE 新建虚拟机：机型与 QEMU 代理]]。
+
 
 1. 点击「创建虚拟机」，并起名。 ![CleanShot 2023-12-09 at 23.10.46@2x](https://blog.xm.mk/posts/0e2c/PVE%20%E5%AE%89%E8%A3%85%20Windows.assets/CleanShot%202023-12-09%20at%2023.10.46@2x.webp)
 2. 加载镜像，并选择对应系统版本，我这里用的是 Windows 10。 ![CleanShot 2023-12-09 at 23.11.42@2x](https://blog.xm.mk/posts/0e2c/PVE%20%E5%AE%89%E8%A3%85%20Windows.assets/CleanShot%202023-12-09%20at%2023.11.42@2x.webp)

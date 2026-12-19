@@ -1,0 +1,71 @@
+{
+  "searchQuery": "",
+  "showNeighboringNodes": true,
+  "performanceMode": false,
+  "filters": [],
+  "showAttachments": false,
+  "hideOrphans": true,
+  "showTags": false,
+  "groups": [
+    {
+      "query": "path:linux/",
+      "color": "#38bdf8"
+    },
+    {
+      "query": "path:homelab/",
+      "color": "#a78bfa"
+    },
+    {
+      "query": "path:监控告警链路追踪/",
+      "color": "#fb7185"
+    },
+    {
+      "query": "path:SRE/",
+      "color": "#2dd4bf"
+    },
+    {
+      "query": "path:VPN/",
+      "color": "#3ddb72"
+    },
+    {
+      "query": "path:随笔/",
+      "color": "#d2e571"
+    }
+  ],
+  "useThemeColors": false,
+  "colorNode": "#94a3b8",
+  "colorTag": "#a88bfa",
+  "colorAttachment": "#475569",
+  "colorLink": "#233041",
+  "colorHighlight": "#233041",
+  "backgroundColor": "#080b14",
+  "nodeSize": 0.6,
+  "tagNodeSize": 0.3,
+  "attachmentNodeSize": 0.3,
+  "linkThickness": 0.3,
+  "nodeShape": "Sphere",
+  "tagShape": "Tetrahedron",
+  "attachmentShape": "Cube",
+  "showNodeLabels": true,
+  "showLabelsOnHoverOnly": true,
+  "labelDistance": 100,
+  "labelFadeThreshold": 0.8,
+  "labelTextSize": 1.5,
+  "labelTextColorLight": "#080b14",
+  "labelTextColorDark": "#e2e8f0",
+  "labelBackgroundColor": "#000000",
+  "labelBackgroundOpacity": 0,
+  "labelOcclusion": true,
+  "useKeyboardControls": true,
+  "keyboardMoveSpeed": 2,
+  "zoomOnClick": true,
+  "rotateSpeed": 0.8,
+  "panSpeed": 1,
+  "zoomSpeed": 0.8,
+  "idleRotate": true,
+  "idleRotateSpeed": 2,
+  "centerForce": 0.05,
+  "repelForce": 15,
+  "linkForce": 0.08,
+  "useWasmPhysics": true
+}

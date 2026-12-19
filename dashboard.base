@@ -1,0 +1,17 @@
+views:
+  - type: table
+    name: 视图
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - file.name
+      - file.basename
+      - tags
+      - type
+      - file.folder
+  - type: kanban
+    name: 视图 2
+    groupBy:
+      property: type
+      direction: ASC

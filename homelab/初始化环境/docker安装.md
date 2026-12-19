@@ -25,6 +25,8 @@ sudo apt update
 
 ### 安装
 
+安装包中的 `containerd.io` 和 `docker-compose-plugin` 分别负责什么，见 [[containerd 与 Docker Compose 的分工]]。
+
 ```javascript
 sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
